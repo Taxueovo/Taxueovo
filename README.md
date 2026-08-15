@@ -78,15 +78,6 @@ Production-grade machining process planning for motor shafts — a LangGraph wor
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Taxueovo" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Taxueovo" alt="Top Languages" />
-</div>
-
----
-
 <div align="center">
   <sub>📍 大连 · Dalian, China &nbsp;·&nbsp; 欢迎交流合作 · Open to collaborations &amp; internships</sub>
   <br/>
