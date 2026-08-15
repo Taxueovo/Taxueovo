@@ -80,14 +80,10 @@ Production-grade machining process planning for motor shafts — a LangGraph wor
 
 ## 📊 GitHub Stats
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Taxueovo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&rank_icon=github">
-  <img alt="Taxueovo's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Taxueovo&show_icons=true&theme=default&hide_border=true&count_private=true&rank_icon=github">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Taxueovo&layout=compact&theme=github_dark&hide_border=true">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taxueovo&layout=compact&theme=default&hide_border=true">
-</picture>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Taxueovo" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Taxueovo" alt="Top Languages" />
+</div>
 
 ---
 
