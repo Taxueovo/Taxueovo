@@ -49,16 +49,6 @@ Building LLM agents, RAG pipelines & CV models with Python & PyTorch.
 > 主攻 **AI Agent 应用**：LangGraph 编排 · RAG 检索 · 人机协同（HITL）。
 > Focus: **AI agent applications** — LangGraph orchestration, RAG grounding & human-in-the-loop.
 
-### 🤖 Sharable-Agent-Crew
-
-用 **Planner + Workers** 团队模式构建 AI Agent 团队：实时观看多 Agent 协作，通过链接 + 访问码发布只读、可运行版本供他人体验。
-
-Build and share **Planner + Workers** AI agent teams — watch them collaborate live, then publish read-only, runnable versions via link + access code.
-
-- **Stack**：TypeScript · React 19 · Cloudflare Workers + D1 (Drizzle) · OpenAI-compatible gateway
-- **Highlights**：协作流水可见（Planning → Working → Review → Final），支持中途干预/重新规划、附件、运行历史，发布后不可变
-
-[![View on GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Taxueovo/Sharable-Agent-Crew)
 
 ### ⚙️ Shaft-Machining-Planner
 
@@ -70,6 +60,18 @@ Production-grade machining process planning for motor shafts — a LangGraph wor
 - **Highlights**：支持键槽/花键/齿轮/内孔/锥度；机床/刀具能力过滤；可选人机协同（HITL）决策；明确工程边界——最终参数需制造工程师复核
 
 [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Taxueovo/Shaft-Machining-Planner)
+
+### 🤖 Sharable-Agent-Crew
+
+用 **Planner + Workers** 团队模式构建 AI Agent 团队：实时观看多 Agent 协作，通过链接 + 访问码发布只读、可运行版本供他人体验。
+
+Build and share **Planner + Workers** AI agent teams — watch them collaborate live, then publish read-only, runnable versions via link + access code.
+
+- **Stack**：TypeScript · React 19 · Cloudflare Workers + D1 (Drizzle) · OpenAI-compatible gateway
+- **Highlights**：协作流水可见（Planning → Working → Review → Final），支持中途干预/重新规划、附件、运行历史，发布后不可变
+
+[![View on GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Taxueovo/Sharable-Agent-Crew)
+
 
 ### More / 更多
 
