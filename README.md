@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Taxueovo
+#Hi, I'm Taxueovo
 
 **AI Agent & Deep Learning developer** · M.Eng candidate @ **Dalian University of Technology** (2027) · 📍 Dalian, China
 
@@ -19,7 +19,7 @@ Building LLM agents, RAG pipelines & CV models with Python & PyTorch.
 
 ## 🛠️ Tech Stack / 技术栈
 
-**🤖 Agent & LLM Applications**
+**Agent & LLM Applications**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
@@ -28,7 +28,7 @@ Building LLM agents, RAG pipelines & CV models with Python & PyTorch.
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 
-**🧠 Deep Learning & Computer Vision**
+**Deep Learning & Computer Vision**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face Transformers](https://img.shields.io/badge/HuggingFace_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=000)
@@ -50,7 +50,7 @@ Building LLM agents, RAG pipelines & CV models with Python & PyTorch.
 > Focus: **AI agent applications** — LangGraph orchestration, RAG grounding & human-in-the-loop.
 
 
-### ⚙️ Shaft-Machining-Planner
+###Shaft-Machining-Planner
 
 面向电机轴加工工艺规划的生产级 Agent：输入轴几何，经 **LangGraph** 编排 + **RAG 检索**（工艺手册与案例库）生成工序路线，导出工艺卡片 Excel。
 
@@ -61,7 +61,7 @@ Production-grade machining process planning for motor shafts — a LangGraph wor
 
 [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Taxueovo/Shaft-Machining-Planner)
 
-### 🤖 Sharable-Agent-Crew
+###Sharable-Agent-Crew
 
 用 **Planner + Workers** 团队模式构建 AI Agent 团队：实时观看多 Agent 协作，通过链接 + 访问码发布只读、可运行版本供他人体验。
 
@@ -75,8 +75,8 @@ Build and share **Planner + Workers** AI agent teams — watch them collaborate 
 
 ### More / 更多
 
-- 🧪 **prepreg-fiber-orientation** — 碳纤维预浸料表面纤维取向回归（ConvNeXt-Tiny，可选 DINOv3 初始化）· CV research
-- 📄 **paper-figures** — 面向学术论文的出版级图表工具（IEEE / Nature / Elsevier / ACM 样式预设）
+-  **prepreg-fiber-orientation** — 碳纤维预浸料表面纤维取向回归（ConvNeXt-Tiny，可选 DINOv3 初始化）· CV research
+-  **paper-figures** — 面向学术论文的出版级图表工具（IEEE / Nature / Elsevier / ACM 样式预设）
 
 ---
 
