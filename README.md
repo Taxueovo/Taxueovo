@@ -11,8 +11,6 @@
 
 Building LLM agents, RAG pipelines & CV models with Python & PyTorch.
 
-<em>Just don't ask me to grind LeetCode — I'd rather ship a repo.</em>
-
 </div>
 
 ---
