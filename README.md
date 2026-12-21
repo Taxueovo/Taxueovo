@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src=".github/assets/hero-cinematic.svg?v=3" width="100%" alt="Taxueovo - AI Agent Systems Engineering" />
+  <img src=".github/assets/hero-cinematic.svg?v=4" width="100%" alt="Taxueovo - AI Agent Systems Engineering" />
 </p>
 
 <p align="center">
