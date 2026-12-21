@@ -1,55 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="284" viewBox="0 0 590 284" role="img" aria-labelledby="title desc">
-  <title id="title">Sharable-Agent-Crew — Multi-Agent Collaboration Platform</title>
-  <desc id="desc">Pure-English clickable project card for Sharable-Agent-Crew, a TypeScript, React 19 and Cloudflare Workers multi-agent platform.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#080E1B"/>
-      <stop offset="100%" stop-color="#0E2033"/>
-    </linearGradient>
-    <radialGradient id="cyanGlow" cx="88%" cy="18%" r="36%">
-      <stop offset="0%" stop-color="#6CE0D4" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#080E1B" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="260" viewBox="0 0 590 260" role="img" aria-labelledby="title desc">
+  <title id="title">Sharable-Agent-Crew - Multi-Agent Platform</title>
+  <desc id="desc">Minimalist editorial card for Sharable-Agent-Crew, a TypeScript, React 19 and Cloudflare Workers multi-agent platform.</desc>
+  <rect x="0.5" y="0.5" width="589" height="259" rx="14" fill="#0B0C10" stroke="#262933" stroke-width="1"/>
 
-  <rect x="0.5" y="0.5" width="589" height="283" rx="18" fill="url(#bg)" stroke="#234257" stroke-width="1.2"/>
-  <rect width="590" height="284" rx="18" fill="url(#cyanGlow)"/>
+  <g transform="translate(32 34)" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" fill="#9A9FA8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">MULTI-AGENT PLATFORM</text>
+    <text x="526" y="0" text-anchor="end" fill="#D5D9E2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">GITHUB  ↗</text>
 
-  <g transform="translate(508 24)" fill="none">
-    <path d="M30 12 L10 38 M30 12 L30 38 M30 12 L50 38" stroke="#6CE0D4" stroke-width="1.3" opacity="0.7"/>
-    <rect x="23" y="4" width="14" height="14" rx="4" fill="#133A4B" stroke="#6CE0D4" stroke-width="1.4"/>
-    <circle cx="10" cy="38" r="5" fill="#132A45" stroke="#85B8FF" stroke-width="1.3"/>
-    <circle cx="30" cy="38" r="5" fill="#132A45" stroke="#85B8FF" stroke-width="1.3"/>
-    <circle cx="50" cy="38" r="5" fill="#132A45" stroke="#85B8FF" stroke-width="1.3"/>
-  </g>
+    <text x="0" y="38" fill="#F5F6F8" font-size="25" font-weight="650" letter-spacing="-0.6">Sharable-Agent-Crew</text>
 
-  <g transform="translate(28 28)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
-    <rect width="166" height="22" rx="5" fill="#0F2930" stroke="#367C79" stroke-width="0.9"/>
-    <circle cx="12" cy="11" r="3" fill="#6CE0D4"/>
-    <text x="23" y="15" fill="#9AF2E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC · MULTI-AGENT</text>
+    <text x="0" y="68" fill="#B6BBC6" font-size="13.5">Web platform for composing Planner and Workers agent teams,</text>
+    <text x="0" y="88" fill="#B6BBC6" font-size="13.5">watching live execution, and sharing immutable runnable versions.</text>
 
-    <text x="0" y="56" fill="#F7FAFF" font-size="24" font-weight="750" letter-spacing="-0.5">Sharable-Agent-Crew</text>
-    <text x="0" y="80" fill="#A9BEDB" font-size="12.5">Build, observe, and share Planner + Workers AI agent teams on the edge</text>
+    <line x1="0" y1="112" x2="526" y2="112" stroke="#1E212B" stroke-width="1"/>
 
-    <line x1="0" y1="98" x2="534" y2="98" stroke="#22324F" stroke-width="1"/>
+    <g transform="translate(0 136)" font-size="12.5">
+      <text x="0" y="0" fill="#6E7482" font-weight="600">Execution</text>
+      <text x="86" y="0" fill="#D5D9E2">Live Planning, Working, Review, Final trace with steering</text>
 
-    <g transform="translate(0 120)" font-size="12.5" fill="#CFDEF2">
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 -7)" fill="#6CE0D4"/>
-      <text x="15" y="0">Live collaboration trace (Planning → Working → Review → Final)</text>
-
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 17)" fill="#78A7FF"/>
-      <text x="15" y="24">Mid-run user steering, replanning, attachments &amp; run history</text>
-
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 41)" fill="#E6C27A"/>
-      <text x="15" y="48">Immutable runnable publishing via share link &amp; access code</text>
-
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 65)" fill="#9AB5DF"/>
-      <text x="15" y="72">Serverless edge runtime built on Cloudflare Workers + D1 (Drizzle)</text>
+      <text x="0" y="26" fill="#6E7482" font-weight="600">Delivery</text>
+      <text x="86" y="26" fill="#D5D9E2">Link and access-code sharing on Cloudflare Workers + D1</text>
     </g>
 
-    <g transform="translate(0 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
-      <text x="0" y="14" fill="#89A2C4">TypeScript · React 19 · Vite · Cloudflare Workers · D1</text>
-      <text x="534" y="14" text-anchor="end" fill="#6CE0D4" font-weight="700">OPEN REPO →</text>
-    </g>
+    <text x="0" y="204" fill="#6F7583" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">TypeScript, React 19, Vite, Cloudflare Workers, Drizzle, D1</text>
   </g>
 </svg>

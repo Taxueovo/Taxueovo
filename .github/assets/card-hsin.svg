@@ -1,61 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="284" viewBox="0 0 590 284" role="img" aria-labelledby="title desc">
-  <title id="title">Hsin — Autonomous Companion Agent Runtime (Private)</title>
-  <desc id="desc">Pure-English architecture card for Hsin, a private host-resident autonomous and companion AI agent runtime.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090E1B"/>
-      <stop offset="100%" stop-color="#131B31"/>
-    </linearGradient>
-    <radialGradient id="cinnabarGlow" cx="88%" cy="18%" r="36%">
-      <stop offset="0%" stop-color="#E04545" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#090E1B" stop-opacity="0"/>
-    </radialGradient>
-    <mask id="miniCrescent">
-      <rect width="590" height="284" fill="black"/>
-      <circle cx="534" cy="46" r="21" fill="white"/>
-      <circle cx="543" cy="41" r="18" fill="black"/>
-    </mask>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="260" viewBox="0 0 590 260" role="img" aria-labelledby="title desc">
+  <title id="title">Hsin - Autonomous Companion Agent Runtime (Private)</title>
+  <desc id="desc">Minimalist editorial card for Hsin, a private host-resident autonomous and companion AI agent runtime.</desc>
+  <rect x="0.5" y="0.5" width="589" height="259" rx="14" fill="#0B0C10" stroke="#262933" stroke-width="1"/>
+  <!-- Quiet crimson top lead-in accent -->
+  <line x1="28" y1="0.5" x2="112" y2="0.5" stroke="#C83E3B" stroke-width="2"/>
 
-  <rect x="0.5" y="0.5" width="589" height="283" rx="18" fill="url(#bg)" stroke="#3B2B3D" stroke-width="1.2"/>
-  <rect width="590" height="284" rx="18" fill="url(#cinnabarGlow)"/>
+  <g transform="translate(32 34)" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <!-- Top quiet header row -->
+    <text x="0" y="0" fill="#C83E3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">AUTONOMOUS COMPANION AGENT</text>
+    <text x="526" y="0" text-anchor="end" fill="#6E7482" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">PRIVATE</text>
 
-  <!-- Top-right celestial crescent & Xin constellation mark -->
-  <g opacity="0.92">
-    <circle cx="534" cy="46" r="29" fill="none" stroke="#E04545" stroke-width="0.7" stroke-dasharray="2 6" opacity="0.45"/>
-    <circle cx="534" cy="46" r="21" fill="#F0D49B" mask="url(#miniCrescent)"/>
-    <circle cx="554" cy="30" r="2.2" fill="#FF6B6B"/>
-    <circle cx="546" cy="22" r="1.3" fill="#DCE8FA"/>
-    <circle cx="560" cy="41" r="1.3" fill="#DCE8FA"/>
-  </g>
+    <!-- Title -->
+    <text x="0" y="38" fill="#F5F6F8" font-size="26" font-weight="650" letter-spacing="-0.6">Hsin</text>
 
-  <g transform="translate(28 28)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
-    <rect width="166" height="22" rx="5" fill="#2E1620" stroke="#C93B43" stroke-width="0.9"/>
-    <circle cx="12" cy="11" r="3" fill="#FF6B6B"/>
-    <text x="23" y="15" fill="#FFB2B2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PRIVATE · AUTONOMOUS</text>
+    <!-- Clean editorial summary -->
+    <text x="0" y="68" fill="#B6BBC6" font-size="13.5">Host-resident personal and companion agent runtime engineered for</text>
+    <text x="0" y="88" fill="#B6BBC6" font-size="13.5">continuous autonomy, persistent memory, and controlled self-healing.</text>
 
-    <text x="0" y="56" fill="#F7FAFF" font-size="25" font-weight="750" letter-spacing="-0.5">Hsin</text>
-    <text x="64" y="55" fill="#8EA6C8" font-size="13.5" font-weight="500">/  Autonomous Companion Agent Runtime</text>
-    <text x="0" y="80" fill="#A9BEDB" font-size="12.5">Host-resident personal &amp; companion agent engineered for long-horizon autonomy</text>
+    <line x1="0" y1="112" x2="526" y2="112" stroke="#1E212B" stroke-width="1"/>
 
-    <line x1="0" y1="98" x2="534" y2="98" stroke="#22324F" stroke-width="1"/>
+    <!-- Clean 2-row architectural spec (no noisy bullets or dots) -->
+    <g transform="translate(0 136)" font-size="12.5">
+      <text x="0" y="0" fill="#6E7482" font-weight="600">Runtime</text>
+      <text x="86" y="0" fill="#D5D9E2">Async host harness, native MCP hub, self-paced wakeups</text>
 
-    <g transform="translate(0 120)" font-size="12.5" fill="#CFDEF2">
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 -7)" fill="#E04545"/>
-      <text x="15" y="0">Independent Host Harness: HTTP / WS / native MCP &amp; warm stream pool</text>
-
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 17)" fill="#E6C27A"/>
-      <text x="15" y="24">Continuous autonomy: self-paced wakeups, desktop presence &amp; open loops</text>
-
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 41)" fill="#6CE0D4"/>
-      <text x="15" y="48">Evidence-grounded memory: SQLite FTS5 + BGE &amp; strict scope isolation</text>
-
-      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 65)" fill="#9AB5DF"/>
-      <text x="15" y="72">Local speech &amp; self-healing: Qwen3-TTS SFT, PySide6 &amp; gated rollback</text>
+      <text x="0" y="26" fill="#6E7482" font-weight="600">Stack</text>
+      <text x="86" y="26" fill="#D5D9E2">SQLite FTS5 + BGE, Qwen3-TTS SFT, PySide6, gated rollback</text>
     </g>
 
-    <g transform="translate(0 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#89A2C4">
-      <text x="0" y="14">Python · asyncio · MCP · FTS5 · Qwen3-TTS · PySide6 · Playwright CDP</text>
-    </g>
+    <!-- Bottom clean comma-separated tech footer -->
+    <text x="0" y="204" fill="#6F7583" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python, asyncio, MCP, SQLite FTS5, Qwen3-TTS, PySide6, Electron</text>
   </g>
 </svg>
