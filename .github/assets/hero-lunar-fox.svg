@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Taxueovo — Heart-Moon Astrolabe &amp; AI Agent Systems</title>
+  <desc id="desc">Art-directed dark obsidian profile banner uniting a calligraphic Heart-Moon Spirit Fox and Heart Mansion constellation with AI agent and deep learning engineering.</desc>
+  <defs>
+    <style>
+      @keyframes slowSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes slowSpinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes threadFlow {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -128; }
+      }
+      @keyframes driftSnow {
+        0%, 100% { transform: translateY(0px); opacity: 0.35; }
+        50% { transform: translateY(7px); opacity: 0.92; }
+      }
+      .orbit-cw {
+        transform-origin: 922px 220px;
+        animation: slowSpin 95s linear infinite;
+      }
+      .orbit-ccw {
+        transform-origin: 922px 220px;
+        animation: slowSpinRev 135s linear infinite;
+      }
+      .antares-pulse {
+        animation: pulseGlow 3.6s ease-in-out infinite;
+      }
+      .silk-thread {
+        stroke-dasharray: 20 12 6 12;
+        animation: threadFlow 11s linear infinite;
+      }
+      .snow-a { animation: driftSnow 5.6s ease-in-out infinite; }
+      .snow-b { animation: driftSnow 7.4s ease-in-out infinite 1.4s; }
+      .snow-c { animation: driftSnow 6.5s ease-in-out infinite 2.8s; }
+    </style>
+
+    <!-- Deep lunar obsidian sky -->
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="52%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#131E36"/>
+    </linearGradient>
+
+    <!-- Moonlight & Antares atmospheric blooms -->
+    <radialGradient id="moonBloom" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#6B8FD6" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#2D4A82" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cinnabarBloom" cx="87%" cy="29%" r="22%">
+      <stop offset="0%" stop-color="#E04545" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#060911" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pale lunar gold to silver crescent -->
+    <linearGradient id="crescentGrad" x1="0.12" y1="0" x2="0.88" y2="1">
+      <stop offset="0%" stop-color="#FFF3D4"/>
+      <stop offset="46%" stop-color="#E8CF96"/>
+      <stop offset="100%" stop-color="#9EB4D4"/>
+    </linearGradient>
+
+    <!-- Sleek silver-white spirit fox body -->
+    <linearGradient id="foxSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#E6EEF9"/>
+      <stop offset="100%" stop-color="#9CB3D4"/>
+    </linearGradient>
+    <linearGradient id="foxShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCE7F7"/>
+      <stop offset="100%" stop-color="#7F98BE"/>
+    </linearGradient>
+
+    <!-- Calligraphic tail gradients with subtle cinnabar tips -->
+    <linearGradient id="tailSilk1" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B9CCE6"/>
+      <stop offset="58%" stop-color="#F2F6FD"/>
+      <stop offset="88%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6B8B8"/>
+    </linearGradient>
+    <linearGradient id="tailSilk2" x1="0" y1="1" x2="0.95" y2="0">
+      <stop offset="0%" stop-color="#8AA4CA" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#DCE7F7" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FF9A9A" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="tailSilk3" x1="0" y1="0.9" x2="1" y2="0.1">
+      <stop offset="0%" stop-color="#6982AA" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#C8D9F0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#E04545" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <!-- Cinnabar-to-gold hairline -->
+    <linearGradient id="cinnabarLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E04545" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#E04545" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#E6C27A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E8F0FC" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ear ink-to-silver gradient (墨尖狐耳) -->
+    <linearGradient id="earTip" x1="0" y1="1" x2="0.8" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#E8F0FB"/>
+      <stop offset="86%" stop-color="#4A5B7A"/>
+      <stop offset="100%" stop-color="#1E273B"/>
+    </linearGradient>
+
+    <pattern id="fineGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#89A6D1" stroke-width="0.6" opacity="0.07"/>
+    </pattern>
+
+    <!-- Razor-graceful waxing/waning sickle crescent mask -->
+    <mask id="crescentMask">
+      <rect width="1200" height="440" fill="black"/>
+      <circle cx="912" cy="222" r="126" fill="white"/>
+      <circle cx="962" cy="194" r="110" fill="black"/>
+    </mask>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowRed" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base obsidian blueprint card -->
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="24" fill="url(#sky)" stroke="#243452" stroke-width="1"/>
+  <rect width="1200" height="440" rx="24" fill="url(#fineGrid)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#moonBloom)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#cinnabarBloom)"/>
+
+  <!-- Corner registration hairlines -->
+  <g stroke="#506A94" stroke-width="1" opacity="0.45" fill="none">
+    <path d="M26 42V26H42"/>
+    <path d="M1158 26H1174V42"/>
+    <path d="M26 398V414H42"/>
+    <path d="M1158 414H1174V398"/>
+  </g>
+
+  <!-- Distant snow ridge horizon -->
+  <path d="M0 398 C190 368, 360 418, 560 390 C760 362, 950 412, 1200 374 L1200 440 L0 440 Z" fill="#050810" opacity="0.55"/>
+  <path d="M0 402 C220 380, 410 422, 630 395 C840 370, 1020 408, 1200 382" fill="none" stroke="#364C70" stroke-width="0.9" opacity="0.35"/>
+
+  <!-- Drifting snow-motes & 4-point starlight (cleanly placed away from text) -->
+  <g fill="#DCE8FA">
+    <g class="snow-a">
+      <circle cx="670" cy="74" r="1.5"/>
+      <circle cx="752" cy="108" r="1.2"/>
+      <circle cx="1116" cy="304" r="1.6"/>
+      <circle cx="628" cy="340" r="1.3"/>
+    </g>
+    <g class="snow-b">
+      <circle cx="718" cy="318" r="1.7"/>
+      <circle cx="808" cy="60" r="1.4"/>
+      <circle cx="1148" cy="186" r="1.3"/>
+      <circle cx="565" cy="92" r="1.1"/>
+    </g>
+    <g class="snow-c">
+      <path d="M744 268 l1.8 5.2 l5.2 1.8 l-5.2 1.8 l-1.8 5.2 l-1.8 -5.2 l-5.2 -1.8 l5.2 -1.8 z" fill="#E8D2A0" opacity="0.78"/>
+      <path d="M1154 70 l1.3 3.8 l3.8 1.3 l-3.8 1.3 l-1.3 3.8 l-1.3 -3.8 l-3.8 -1.3 l3.8 -1.3 z" fill="#DCE8FA" opacity="0.68"/>
+      <path d="M686 168 l1.2 3.4 l3.4 1.2 l-3.4 1.2 l-1.2 3.4 l-1.2 -3.4 l-3.4 -1.2 l3.4 -1.2 z" fill="#DCE8FA" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- RIGHT CENTERPIECE: Celestial Astrolabe + Heart Mansion + Aristocratic Heart-Moon Fox -->
+  <g>
+    <!-- Rotating outer celestial rings -->
+    <g class="orbit-cw" fill="none">
+      <circle cx="922" cy="220" r="178" stroke="#7E9EC9" stroke-width="0.8" stroke-dasharray="3 9" opacity="0.32"/>
+      <circle cx="922" cy="220" r="156" stroke="#E6C27A" stroke-width="0.65" stroke-dasharray="48 16 8 16" opacity="0.28"/>
+      <g stroke="#9EB9DE" stroke-width="1" opacity="0.35">
+        <line x1="922" y1="38" x2="922" y2="48"/>
+        <line x1="922" y1="392" x2="922" y2="402"/>
+        <line x1="740" y1="220" x2="750" y2="220"/>
+        <line x1="1094" y1="220" x2="1104" y2="220"/>
+        <line x1="796" y1="94" x2="803" y2="101"/>
+        <line x1="1041" y1="339" x2="1048" y2="346"/>
+        <line x1="1048" y1="94" x2="1041" y2="101"/>
+        <line x1="803" y1="339" x2="796" y2="346"/>
+      </g>
+    </g>
+
+    <g class="orbit-ccw" fill="none">
+      <circle cx="922" cy="220" r="136" stroke="#6CE0D4" stroke-width="0.6" stroke-dasharray="2 14" opacity="0.24"/>
+      <circle cx="1058" cy="220" r="2.6" fill="#E6C27A" opacity="0.72"/>
+      <circle cx="786" cy="220" r="2.2" fill="#E04545" opacity="0.78"/>
+    </g>
+
+    <circle cx="922" cy="220" r="167" fill="none" stroke="#364E74" stroke-width="0.7" opacity="0.45"/>
+
+    <!-- Heart Mansion Constellation: 心宿三星 (σ Sco, α Sco Antares, τ Sco) -->
+    <g>
+      <path d="M1018 82 L1064 122 L1098 176" fill="none" stroke="#C4D4EC" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.62"/>
+      <circle cx="1018" cy="82" r="2.6" fill="#EEF4FF"/>
+      <g class="antares-pulse" filter="url(#glowRed)">
+        <circle cx="1064" cy="122" r="5.5" fill="#E04545" opacity="0.45"/>
+        <path d="M1064 110 L1066 120 L1076 122 L1066 124 L1064 134 L1062 124 L1052 122 L1062 120 Z" fill="#FF6E6E"/>
+        <circle cx="1064" cy="122" r="2.5" fill="#FFF3E6"/>
+      </g>
+      <circle cx="1098" cy="176" r="2.5" fill="#EEF4FF"/>
+      <text x="1080" y="114" fill="#A4BBD8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" letter-spacing="1.4" opacity="0.82">XIN · ANTARES</text>
+    </g>
+
+    <!-- Luminous Crescent Moon (弦月) -->
+    <g filter="url(#glowSoft)">
+      <circle cx="912" cy="222" r="126" fill="url(#crescentGrad)" mask="url(#crescentMask)" opacity="0.95"/>
+    </g>
+    <circle cx="912" cy="222" r="126" fill="none" stroke="#FFF6DF" stroke-width="0.9" mask="url(#crescentMask)" opacity="0.5"/>
+
+    <!-- CALLIGRAPHIC ARISTOCRATIC HEART-MOON SPIRIT FOX (心月狐) -->
+    <g>
+      <!-- Tail Layer 3 (outer sweeping ribbon arcing high toward Antares) -->
+      <path d="M944 294 C1018 334, 1104 282, 1094 196 C1090 162, 1068 138, 1044 136 C1064 156, 1068 196, 1048 238 C1026 282, 976 294, 938 282 Z"
+            fill="url(#tailSilk3)"/>
+
+      <!-- Tail Layer 2 (mid luminous billowing ribbon curling inward) -->
+      <path d="M936 296 C996 340, 1076 312, 1076 234 C1076 190, 1048 164, 1018 172 C1040 186, 1046 224, 1020 262 C994 296, 956 298, 930 282 Z"
+            fill="url(#tailSilk2)"/>
+
+      <!-- Tail Layer 1 (foreground sculpted snow-white silk tail with tapered flame tip) -->
+      <path d="M926 294 C974 334, 1048 318, 1060 258 C1066 226, 1046 202, 1020 206 C1036 218, 1034 252, 1004 276 C978 296, 948 294, 924 278 Z"
+            fill="url(#tailSilk1)"/>
+
+      <!-- Delicate inner tail sheen curve -->
+      <path d="M946 296 C990 314, 1036 290, 1044 246" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity="0.72"/>
+
+      <!-- Animated Cinnabar Silk Thread (朱砂红缕) weaving along lunar arc and fox tails -->
+      <path class="silk-thread"
+            d="M838 266 C878 324, 982 356, 1054 308 C1104 274, 1114 206, 1078 152 C1058 124, 1032 128, 1020 144"
+            fill="none" stroke="#E04545" stroke-width="1.5" stroke-linecap="round" opacity="0.88"/>
+      <path d="M852 282 C904 332, 996 348, 1058 302"
+            fill="none" stroke="#F4D392" stroke-width="0.85" stroke-linecap="round" opacity="0.52"/>
+
+      <!-- Slender, poised fox body: arched feline-vulpine spine + tucked elegant forepaws -->
+      <!-- Main lithe torso & haunch -->
+      <path d="M902 198
+               C922 204, 942 224, 954 252
+               C962 272, 954 294, 932 302
+               C910 310, 882 306, 868 296
+               C874 286, 886 284, 896 284
+               C892 268, 890 248, 888 228
+               C888 214, 892 204, 902 198 Z"
+            fill="url(#foxSilver)"/>
+
+      <!-- Graceful tucked front leg & slender forepaw silhouette -->
+      <path d="M888 232 C882 252, 876 276, 864 294 C872 298, 884 298, 894 294 C896 274, 898 252, 902 238 Z"
+            fill="#FFFFFF"/>
+
+      <!-- Sculpted layered chest mane / neck ruff (flowing 3-pointed fur wisps) -->
+      <path d="M884 200 C874 212, 870 226, 876 240 C882 232, 888 228, 896 228 C890 238, 888 248, 896 258 C904 244, 912 234, 922 228 C912 216, 902 204, 884 200 Z"
+            fill="#FFFFFF"/>
+
+      <!-- Subtle moonlight contour shadow on hindquarter -->
+      <path d="M918 226 C936 242, 946 268, 934 296 C950 288, 958 266, 948 244 C940 228, 928 220, 918 226 Z"
+            fill="url(#foxShade)" opacity="0.34"/>
+
+      <!-- ARISTOCRATIC FOX HEAD & BACKWARD-SWEPT SHARP EARS (墨尖狐耳) -->
+      <!-- Far ear (swept gracefully back-right, sharp vulpine triangle) -->
+      <path d="M914 162 C932 138, 958 124, 978 122 C966 144, 950 164, 932 174 Z" fill="url(#earTip)"/>
+      <path d="M924 159 C938 143, 954 134, 966 132 C957 146, 946 158, 932 166 Z" fill="#D94040" opacity="0.72"/>
+
+      <!-- Near ear (wide-based, sleek, swept back at ~42°, crisp pointed dark tip) -->
+      <path d="M894 164 C904 134, 924 114, 948 106 C944 132, 934 156, 916 172 Z" fill="url(#earTip)"/>
+      <path d="M902 160 C911 138, 924 125, 938 119 C934 136, 926 152, 914 164 Z" fill="#E04545" opacity="0.82"/>
+
+      <!-- Regal, slender triangular fox head & elongated snout (pointing left-downward gracefully) -->
+      <path d="M894 158
+               C910 154, 928 160, 938 172
+               C944 180, 944 190, 936 196
+               C944 195, 948 199, 938 205
+               C924 210, 906 210, 892 204
+               C876 198, 856 192, 838 186
+               C844 181, 856 175, 870 168
+               C878 163, 886 159, 894 158 Z"
+            fill="url(#foxSilver)"/>
+
+      <!-- Sweeping white cheek-feather tufts (颊羽) -->
+      <path d="M918 190 C932 192, 944 196, 950 202 C936 206, 922 206, 910 202 Z" fill="#FFFFFF" opacity="0.92"/>
+      <!-- Sleek nose tip -->
+      <path d="M838 186 L843 184.2 L842.5 187.8 Z" fill="#1E2B44"/>
+
+      <!-- Signature Heart-Moon Fox narrow half-lidded phoenix eye (丹凤狭目 + 朱砂眼尾 + 泪痣) -->
+      <!-- Delicate dark upper lid -->
+      <path d="M876 179.5 Q890 174.5 905 177.5" fill="none" stroke="#162034" stroke-width="1.9" stroke-linecap="round"/>
+      <!-- Vivid cinnabar outer-canthus sweep (朱砂眼尾飞翘) -->
+      <path d="M894 176.5 Q906 176.5 917 171.5" fill="none" stroke="#E04545" stroke-width="2.3" stroke-linecap="round"/>
+      <!-- Subtle pale-gold iris slit -->
+      <ellipse cx="890" cy="178.4" rx="3.5" ry="1.15" fill="#F2C874"/>
+      <!-- Delicate cinnabar dot beneath right/visible eye (朱砂泪痣) -->
+      <circle cx="892.5" cy="184.2" r="1.35" fill="#E04545"/>
+      <!-- Tiny cinnabar forehead crescent emblem (眉心朱砂月印) -->
+      <path d="M898 163.5 A3.2 3.2 0 1 0 903.5 166 A2.5 2.5 0 1 1 898 163.5 Z" fill="#E04545" opacity="0.88"/>
+
+      <!-- Delicate cinnabar neck cord with tiny lunar gold bead (颈间红绳月铃) -->
+      <path d="M888 205 Q906 213 924 208" fill="none" stroke="#E04545" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+      <circle cx="904" cy="211.5" r="2.3" fill="#F2D086" stroke="#C93232" stroke-width="0.6"/>
+    </g>
+
+    <!-- Bottom-right astrolabe caption -->
+    <text x="1136" y="408" text-anchor="end" fill="#738BB0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.6">28 MANSIONS · XIN · LUNAR FOX</text>
+  </g>
+
+  <!-- LEFT COLUMN: Editorial Identity & Cinnabar Seal -->
+  <g transform="translate(64 62)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <!-- Eyebrow with cinnabar diamond -->
+    <g>
+      <path d="M5 0 L10 5 L5 10 L0 5 Z" fill="#E04545"/>
+      <text x="20" y="9" fill="#9FB7D8" font-size="12" font-weight="650" letter-spacing="2.2">AI AGENT SYSTEMS · MULTIMODAL · APPLIED DL</text>
+    </g>
+
+    <!-- Display Name + Tightly Placed Traditional Cinnabar Seal (踏雪 朱文印) -->
+    <text x="0" y="88" fill="#F7FAFF" font-size="58" font-weight="760" letter-spacing="-1.6">Taxueovo</text>
+
+    <g transform="translate(274 43)">
+      <rect width="38" height="46" rx="5" fill="#C93232" fill-opacity="0.16" stroke="#E04545" stroke-width="1.8"/>
+      <rect x="3.2" y="3.2" width="31.6" height="39.6" rx="3" fill="none" stroke="#E04545" stroke-width="0.6" opacity="0.58"/>
+      <text x="19" y="21" text-anchor="middle" fill="#FF7373" font-family="'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif" font-size="14.5" font-weight="700">踏</text>
+      <text x="19" y="38.5" text-anchor="middle" fill="#FF7373" font-family="'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif" font-size="14.5" font-weight="700">雪</text>
+    </g>
+
+    <!-- Subtitle & Academic affiliation -->
+    <text x="2" y="132" fill="#D6E4F6" font-size="19.5" font-weight="500">Architecting autonomous runtimes, vision models &amp; systems that ship.</text>
+    <text x="2" y="162" fill="#8BA3C4" font-size="14" font-weight="500">M.Eng Candidate · Dalian University of Technology (2027)  /  Dalian, China</text>
+
+    <!-- Cinnabar-to-lunar horizontal accent hairline -->
+    <rect x="0" y="190" width="540" height="1.5" fill="url(#cinnabarLine)"/>
+
+    <!-- 4 Crisp Index Chips -->
+    <g transform="translate(0 218)">
+      <rect width="142" height="36" rx="7" fill="#0F1B30" stroke="#2D4569" stroke-width="1"/>
+      <text x="14" y="22.5" fill="#E04545" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">01</text>
+      <text x="36" y="22.5" fill="#E2ECF9" font-size="12.5" font-weight="600">Harness &amp; MCP</text>
+
+      <rect x="152" width="136" height="36" rx="7" fill="#0F1B30" stroke="#2D4569" stroke-width="1"/>
+      <text x="166" y="22.5" fill="#E6C27A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">02</text>
+      <text x="188" y="22.5" fill="#E2ECF9" font-size="12.5" font-weight="600">PyTorch &amp; SFT</text>
+
+      <rect x="298" width="144" height="36" rx="7" fill="#0F1B30" stroke="#2D4569" stroke-width="1"/>
+      <text x="312" y="22.5" fill="#6CE0D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">03</text>
+      <text x="334" y="22.5" fill="#E2ECF9" font-size="12.5" font-weight="600">Desktop &amp; Edge</text>
+
+      <rect x="452" width="128" height="36" rx="7" fill="#0F1B30" stroke="#2D4569" stroke-width="1"/>
+      <text x="466" y="22.5" fill="#9BB5DF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">04</text>
+      <text x="488" y="22.5" fill="#E2ECF9" font-size="12.5" font-weight="600">Sci-Viz &amp; 3D</text>
+    </g>
+
+    <!-- Refined monospace stack strip -->
+    <text x="2" y="294" fill="#89A2C2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="0.45">PYTHON · TYPESCRIPT · LANGGRAPH · MCP · PYTORCH · QWEN3-TTS · FASTAPI · WORKERS · PYSIDE6</text>
+  </g>
+</svg>

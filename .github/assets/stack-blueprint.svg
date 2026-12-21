@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title desc">
+  <title id="title">Technical Architecture &amp; Stack Blueprint</title>
+  <desc id="desc">Four-pillar engineering stack matrix across Agent Systems, Deep Learning and Multimodal, Full-Stack and Desktop, and Scientific Visualization.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0E172B"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#85A4D0" stroke-width="0.55" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="367" rx="20" fill="url(#bg)" stroke="#21324F" stroke-width="1"/>
+  <rect width="1200" height="368" rx="20" fill="url(#grid)"/>
+
+  <!-- Header bar -->
+  <g transform="translate(32 28)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <path d="M4.5 0 L9 4.5 L4.5 9 L0 4.5 Z" fill="#E04545"/>
+    <text x="18" y="8.5" fill="#DCE8FA" font-size="12" font-weight="700" letter-spacing="2">01 / TECHNICAL ARCHITECTURE &amp; STACK</text>
+    <text x="1136" y="8.5" text-anchor="end" fill="#6F89AD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1">SYSTEMS MATRIX · 2026</text>
+  </g>
+  <line x1="32" y1="52" x2="1168" y2="52" stroke="#1E2F4B" stroke-width="1"/>
+
+  <!-- 2x2 Quadrant Grid -->
+  <!-- Quadrant 01: Agent Systems & Harness -->
+  <g transform="translate(32 68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <rect width="558" height="134" rx="14" fill="#0B1324" stroke="#223554" stroke-width="1"/>
+    <circle cx="22" cy="24" r="4" fill="#E04545"/>
+    <text x="34" y="28" fill="#F2F7FF" font-size="14" font-weight="700">Agent Systems, Orchestration &amp; Memory</text>
+    <text x="536" y="28" text-anchor="end" fill="#E04545" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">01</text>
+    <text x="20" y="48" fill="#7D96B8" font-size="11.5">Host-resident harnesses, MCP ecosystems, hybrid retrieval &amp; controlled self-healing</text>
+
+    <!-- Row 1 chips -->
+    <g transform="translate(20 62)" font-size="11.5" font-weight="600">
+      <rect width="122" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="61" y="17" text-anchor="middle" fill="#E3EDF9">Python · asyncio</text>
+      <rect x="130" width="90" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="175" y="17" text-anchor="middle" fill="#E3EDF9">LangGraph</text>
+      <rect x="228" width="60" height="26" rx="6" fill="#2A1620" stroke="#9B3840"/><text x="258" y="17" text-anchor="middle" fill="#FFABAB">MCP</text>
+      <rect x="296" width="110" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="351" y="17" text-anchor="middle" fill="#E3EDF9">Host Harness</text>
+      <rect x="414" width="104" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="466" y="17" text-anchor="middle" fill="#E3EDF9">SQLite FTS5</text>
+    </g>
+    <!-- Row 2 chips -->
+    <g transform="translate(20 95)" font-size="11.5" font-weight="600">
+      <rect width="112" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="56" y="17" text-anchor="middle" fill="#E3EDF9">BGE · Chroma</text>
+      <rect x="120" width="122" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="181" y="17" text-anchor="middle" fill="#E3EDF9">Playwright CDP</text>
+      <rect x="250" width="84" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="292" y="17" text-anchor="middle" fill="#E3EDF9">Pydantic</text>
+      <rect x="342" width="176" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="430" y="17" text-anchor="middle" fill="#E3EDF9">OpenAI · Gemini Routing</text>
+    </g>
+  </g>
+
+  <!-- Quadrant 02: Deep Learning, Vision & Speech -->
+  <g transform="translate(610 68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <rect width="558" height="134" rx="14" fill="#0B1324" stroke="#223554" stroke-width="1"/>
+    <circle cx="22" cy="24" r="4" fill="#E6C27A"/>
+    <text x="34" y="28" fill="#F2F7FF" font-size="14" font-weight="700">Deep Learning, Computer Vision &amp; Speech</text>
+    <text x="536" y="28" text-anchor="end" fill="#E6C27A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">02</text>
+    <text x="20" y="48" fill="#7D96B8" font-size="11.5">Spatial-frequency CV backbones, uncertainty estimation &amp; BF16 speech fine-tuning</text>
+
+    <!-- Row 1 chips -->
+    <g transform="translate(20 62)" font-size="11.5" font-weight="600">
+      <rect width="98" height="26" rx="6" fill="#252014" stroke="#8C723D"/><text x="49" y="17" text-anchor="middle" fill="#F6DC9E">PyTorch 2.x</text>
+      <rect x="106" width="114" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="163" y="17" text-anchor="middle" fill="#E3EDF9">Transformers</text>
+      <rect x="228" width="118" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="287" y="17" text-anchor="middle" fill="#E3EDF9">BF16 LoRA SFT</text>
+      <rect x="354" width="82" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="395" y="17" text-anchor="middle" fill="#E3EDF9">ConvNeXt</text>
+      <rect x="444" width="74" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="481" y="17" text-anchor="middle" fill="#E3EDF9">DINOv3</text>
+    </g>
+    <!-- Row 2 chips -->
+    <g transform="translate(20 95)" font-size="11.5" font-weight="600">
+      <rect width="120" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="60" y="17" text-anchor="middle" fill="#E3EDF9">Qwen3-TTS SFT</text>
+      <rect x="128" width="134" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="195" y="17" text-anchor="middle" fill="#E3EDF9">SenseVoice ONNX</text>
+      <rect x="270" width="128" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="334" y="17" text-anchor="middle" fill="#E3EDF9">OpenCV · FFmpeg</text>
+      <rect x="406" width="112" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="462" y="17" text-anchor="middle" fill="#E3EDF9">FFT · Uncertainty</text>
+    </g>
+  </g>
+
+  <!-- Quadrant 03: Full-Stack, Desktop & Edge -->
+  <g transform="translate(32 216)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <rect width="558" height="134" rx="14" fill="#0B1324" stroke="#223554" stroke-width="1"/>
+    <circle cx="22" cy="24" r="4" fill="#6CE0D4"/>
+    <text x="34" y="28" fill="#F2F7FF" font-size="14" font-weight="700">Full-Stack, Native Desktop &amp; Edge</text>
+    <text x="536" y="28" text-anchor="end" fill="#6CE0D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">03</text>
+    <text x="20" y="48" fill="#7D96B8" font-size="11.5">Async backend APIs, serverless edge applications &amp; native Windows desktop clients</text>
+
+    <!-- Row 1 chips -->
+    <g transform="translate(20 62)" font-size="11.5" font-weight="600">
+      <rect width="84" height="26" rx="6" fill="#102930" stroke="#367C79"/><text x="42" y="17" text-anchor="middle" fill="#9AF2E8">FastAPI</text>
+      <rect x="92" width="96" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="140" y="17" text-anchor="middle" fill="#E3EDF9">TypeScript</text>
+      <rect x="196" width="84" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="238" y="17" text-anchor="middle" fill="#E3EDF9">React 19</text>
+      <rect x="288" width="142" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="359" y="17" text-anchor="middle" fill="#E3EDF9">Cloudflare Workers</text>
+      <rect x="438" width="80" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="478" y="17" text-anchor="middle" fill="#E3EDF9">Drizzle</text>
+    </g>
+    <!-- Row 2 chips -->
+    <g transform="translate(20 95)" font-size="11.5" font-weight="600">
+      <rect width="112" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="56" y="17" text-anchor="middle" fill="#E3EDF9">PySide6 · Qt6</text>
+      <rect x="120" width="88" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="164" y="17" text-anchor="middle" fill="#E3EDF9">Electron</text>
+      <rect x="216" width="102" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="267" y="17" text-anchor="middle" fill="#E3EDF9">WebSockets</text>
+      <rect x="326" width="96" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="374" y="17" text-anchor="middle" fill="#E3EDF9">D1 · SQLite</text>
+      <rect x="430" width="88" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="474" y="17" text-anchor="middle" fill="#E3EDF9">Win32 API</text>
+    </g>
+  </g>
+
+  <!-- Quadrant 04: Scientific Visualization & 3D -->
+  <g transform="translate(610 216)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <rect width="558" height="134" rx="14" fill="#0B1324" stroke="#223554" stroke-width="1"/>
+    <circle cx="22" cy="24" r="4" fill="#9AB5DF"/>
+    <text x="34" y="28" fill="#F2F7FF" font-size="14" font-weight="700">Scientific Visualization, 3D &amp; Engineering CI</text>
+    <text x="536" y="28" text-anchor="end" fill="#9AB5DF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">04</text>
+    <text x="20" y="48" fill="#7D96B8" font-size="11.5">Deterministic publication figures, procedural 3D rendering &amp; automated verification</text>
+
+    <!-- Row 1 chips -->
+    <g transform="translate(20 62)" font-size="11.5" font-weight="600">
+      <rect width="102" height="26" rx="6" fill="#162540" stroke="#4D6E9E"/><text x="51" y="17" text-anchor="middle" fill="#C4DCFF">Matplotlib</text>
+      <rect x="110" width="166" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="193" y="17" text-anchor="middle" fill="#E3EDF9">Blender · bpy · Cycles</text>
+      <rect x="284" width="128" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="348" y="17" text-anchor="middle" fill="#E3EDF9">PDF · SVG · 300 DPI</text>
+      <rect x="420" width="98" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="469" y="17" text-anchor="middle" fill="#E3EDF9">IEEE / Nature</text>
+    </g>
+    <!-- Row 2 chips -->
+    <g transform="translate(20 95)" font-size="11.5" font-weight="600">
+      <rect width="126" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="63" y="17" text-anchor="middle" fill="#E3EDF9">GitHub Actions</text>
+      <rect x="134" width="128" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="198" y="17" text-anchor="middle" fill="#E3EDF9">Regression Gates</text>
+      <rect x="270" width="112" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="326" y="17" text-anchor="middle" fill="#E3EDF9">Agent Skills</text>
+      <rect x="390" width="128" height="26" rx="6" fill="#132138" stroke="#2E466C"/><text x="454" y="17" text-anchor="middle" fill="#E3EDF9">Git · CodeVault</text>
+    </g>
+  </g>
+</svg>

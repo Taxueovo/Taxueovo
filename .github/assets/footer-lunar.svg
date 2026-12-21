@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-labelledby="title desc">
+  <title id="title">Taxueovo Footer — Dalian, China</title>
+  <desc id="desc">Minimalist lunar footer bar with location, availability, and personal engineering motto.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1629"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#223554" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E04545" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#223554" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="footCrescent">
+      <rect width="1200" height="92" fill="black"/>
+      <circle cx="44" cy="46" r="13" fill="white"/>
+      <circle cx="49" cy="43" r="11" fill="black"/>
+    </mask>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="91" rx="16" fill="url(#bg)" stroke="#1F304D" stroke-width="1"/>
+  <rect x="260" y="0.5" width="680" height="1.2" fill="url(#rule)"/>
+
+  <!-- Left tiny lunar-fox crescent emblem -->
+  <circle cx="44" cy="46" r="13" fill="#E8CF96" mask="url(#footCrescent)"/>
+  <circle cx="57" cy="36" r="2" fill="#E04545"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <!-- Center signature quote -->
+    <text x="600" y="39" text-anchor="middle" fill="#DCE8FA" font-size="14.5" font-style="italic" font-weight="500">"I do like algorithms — I just prefer the ones that ship."</text>
+    <text x="600" y="64" text-anchor="middle" fill="#7D96B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">DALIAN, CHINA  ·  OPEN TO COLLABORATIONS &amp; INTERNSHIPS  ·  TAXUEOVO</text>
+  </g>
+
+  <!-- Right subtle Xin 3-star constellation mark -->
+  <g transform="translate(1134 32)">
+    <path d="M0 4 L14 14 L24 28" fill="none" stroke="#6E88AE" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <circle cx="0" cy="4" r="1.8" fill="#DCE8FA"/>
+    <circle cx="14" cy="14" r="2.6" fill="#E04545"/>
+    <circle cx="24" cy="28" r="1.8" fill="#DCE8FA"/>
+  </g>
+</svg>

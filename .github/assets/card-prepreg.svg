@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="284" viewBox="0 0 590 284" role="img" aria-labelledby="title desc">
+  <title id="title">Prepreg-Fiber-Orientation — Computer Vision Research</title>
+  <desc id="desc">Clickable project card for Prepreg-Fiber-Orientation, a PyTorch ConvNeXt and DINOv3 vision model for carbon-fiber orientation regression.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#141C35"/>
+    </linearGradient>
+    <radialGradient id="indigoGlow" cx="88%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#8AA8FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="589" height="283" rx="18" fill="url(#bg)" stroke="#2A3C63" stroke-width="1.2"/>
+  <rect width="590" height="284" rx="18" fill="url(#indigoGlow)"/>
+
+  <!-- Top-right annular FFT & oriented fiber lines icon -->
+  <g transform="translate(534 46)" fill="none">
+    <circle r="22" stroke="#78A7FF" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.7"/>
+    <circle r="13" stroke="#9AB5DF" stroke-width="1" opacity="0.55"/>
+    <g stroke="#DCE8FA" stroke-width="1.3" stroke-linecap="round" opacity="0.88" transform="rotate(-28)">
+      <line x1="-14" y1="-6" x2="14" y2="-6"/>
+      <line x1="-16" y1="0" x2="16" y2="0" stroke="#E04545"/>
+      <line x1="-14" y1="6" x2="14" y2="6"/>
+    </g>
+  </g>
+
+  <g transform="translate(28 28)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <!-- Status tag -->
+    <rect width="174" height="22" rx="5" fill="#152340" stroke="#4D6E9E" stroke-width="0.9"/>
+    <circle cx="12" cy="11" r="3" fill="#8AA8FF"/>
+    <text x="23" y="15" fill="#C4DCFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC · CV RESEARCH</text>
+
+    <!-- Title & Bilingual subtitle -->
+    <text x="0" y="56" fill="#F7FAFF" font-size="24" font-weight="750" letter-spacing="-0.5">Prepreg-Fiber-Orientation</text>
+    <text x="0" y="80" fill="#A9BEDB" font-size="13">碳纤维预浸料表面纤维取向角回归与不确定性估计研究代码</text>
+
+    <line x1="0" y1="98" x2="534" y2="98" stroke="#22324F" stroke-width="1"/>
+
+    <!-- Engineering highlights -->
+    <g transform="translate(0 120)" font-size="12.5" fill="#CFDEF2">
+      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 -7)" fill="#8AA8FF"/>
+      <text x="15" y="0">ConvNeXt-Tiny backbone with optional DINOv3 self-supervised init</text>
+
+      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 17)" fill="#E04545"/>
+      <text x="15" y="24">Orientation-aware attention + annular FFT frequency branch</text>
+
+      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 41)" fill="#E6C27A"/>
+      <text x="15" y="48">Heteroscedastic uncertainty estimation for acute angle regression</text>
+
+      <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 65)" fill="#6CE0D4"/>
+      <text x="15" y="72">Sanitized release with GST baseline, sample patches &amp; CI checks</text>
+    </g>
+
+    <!-- Bottom stack strip + open arrow -->
+    <g transform="translate(0 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+      <text x="0" y="14" fill="#89A2C4">PyTorch 2.x · ConvNeXt · DINOv3 · FFT · Uncertainty</text>
+      <text x="534" y="14" text-anchor="end" fill="#9BC0FF" font-weight="700">OPEN REPO →</text>
+    </g>
+  </g>
+</svg>
