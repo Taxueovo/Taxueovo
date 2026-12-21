@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="284" viewBox="0 0 590 284" role="img" aria-labelledby="title desc">
-  <title id="title">Hsin — Private Personal Agent Harness Architecture</title>
-  <desc id="desc">Architecture overview card for Hsin, a private host-resident multi-channel AI agent runtime.</desc>
+  <title id="title">Hsin — Autonomous Companion Agent Runtime (Private)</title>
+  <desc id="desc">Pure-English architecture card for Hsin, a private host-resident autonomous and companion AI agent runtime.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#090E1B"/>
@@ -20,7 +20,7 @@
   <rect x="0.5" y="0.5" width="589" height="283" rx="18" fill="url(#bg)" stroke="#3B2B3D" stroke-width="1.2"/>
   <rect width="590" height="284" rx="18" fill="url(#cinnabarGlow)"/>
 
-  <!-- Top-right subtle Heart-Moon emblem -->
+  <!-- Top-right celestial crescent & Xin constellation mark -->
   <g opacity="0.92">
     <circle cx="534" cy="46" r="29" fill="none" stroke="#E04545" stroke-width="0.7" stroke-dasharray="2 6" opacity="0.45"/>
     <circle cx="534" cy="46" r="21" fill="#F0D49B" mask="url(#miniCrescent)"/>
@@ -30,34 +30,30 @@
   </g>
 
   <g transform="translate(28 28)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
-    <!-- Status tag -->
-    <rect width="128" height="22" rx="5" fill="#2E1620" stroke="#C93B43" stroke-width="0.9"/>
+    <rect width="166" height="22" rx="5" fill="#2E1620" stroke="#C93B43" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="3" fill="#FF6B6B"/>
-    <text x="23" y="15" fill="#FFB2B2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PRIVATE · CORE</text>
+    <text x="23" y="15" fill="#FFB2B2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PRIVATE · AUTONOMOUS</text>
 
-    <!-- Title & Bilingual subtitle -->
     <text x="0" y="56" fill="#F7FAFF" font-size="25" font-weight="750" letter-spacing="-0.5">Hsin</text>
-    <text x="64" y="55" fill="#8EA6C8" font-size="13.5" font-weight="500">/  Host-Resident Personal Agent Runtime</text>
-    <text x="0" y="80" fill="#A9BEDB" font-size="13">宿主机常驻多通道个人 AI Agent 运行时与受控自愈内核</text>
+    <text x="64" y="55" fill="#8EA6C8" font-size="13.5" font-weight="500">/  Autonomous Companion Agent Runtime</text>
+    <text x="0" y="80" fill="#A9BEDB" font-size="12.5">Host-resident personal &amp; companion agent engineered for long-horizon autonomy</text>
 
     <line x1="0" y1="98" x2="534" y2="98" stroke="#22324F" stroke-width="1"/>
 
-    <!-- Engineering highlights (zero persona details, pure systems architecture) -->
     <g transform="translate(0 120)" font-size="12.5" fill="#CFDEF2">
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 -7)" fill="#E04545"/>
-      <text x="15" y="0">Independent Host Harness · HTTP / WS / native MCP &amp; warm stream pool</text>
+      <text x="15" y="0">Independent Host Harness: HTTP / WS / native MCP &amp; warm stream pool</text>
 
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 17)" fill="#E6C27A"/>
-      <text x="15" y="24">Evidence-grounded memory · SQLite FTS5 + BGE + strict scope isolation</text>
+      <text x="15" y="24">Continuous autonomy: self-paced wakeups, desktop presence &amp; open loops</text>
 
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 41)" fill="#6CE0D4"/>
-      <text x="15" y="48">Local multimodal stack · Qwen3-TTS BF16 SFT · SenseVoice · PySide6/Electron</text>
+      <text x="15" y="48">Evidence-grounded memory: SQLite FTS5 + BGE &amp; strict scope isolation</text>
 
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 65)" fill="#9AB5DF"/>
-      <text x="15" y="72">Two-tier autonomous self-healing · regression gates &amp; detached rollback</text>
+      <text x="15" y="72">Local speech &amp; self-healing: Qwen3-TTS SFT, PySide6 &amp; gated rollback</text>
     </g>
 
-    <!-- Bottom stack strip -->
     <g transform="translate(0 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#89A2C4">
       <text x="0" y="14">Python · asyncio · MCP · FTS5 · Qwen3-TTS · PySide6 · Playwright CDP</text>
     </g>

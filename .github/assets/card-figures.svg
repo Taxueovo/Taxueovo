@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-labelledby="title desc">
   <title id="title">Paper-Figures — Publication-Grade Scientific Figure CLI and Agent Skill</title>
-  <desc id="desc">Clickable wide card for Paper-Figures, producing deterministic IEEE, Nature, Elsevier, and ACM PDF, SVG, and 300-DPI PNG figures from real data.</desc>
+  <desc id="desc">Pure-English clickable wide card for Paper-Figures, generating validated IEEE, Nature, Elsevier, and ACM PDF, SVG, and 300-DPI PNG figures from real data.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#080D19"/>
@@ -14,32 +14,26 @@
 
   <rect x="0.5" y="0.5" width="1199" height="155" rx="18" fill="url(#bg)" stroke="#24385B" stroke-width="1.2"/>
 
-  <!-- Left content -->
   <g transform="translate(32 26)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
-    <rect width="194" height="22" rx="5" fill="#102930" stroke="#367C79" stroke-width="0.9"/>
+    <rect width="188" height="22" rx="5" fill="#102930" stroke="#367C79" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="3" fill="#6CE0D4"/>
-    <text x="23" y="15" fill="#9AF2E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC · SCIENTIFIC TOOL</text>
+    <text x="23" y="15" fill="#9AF2E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC · AGENT SKILL</text>
 
     <text x="0" y="54" fill="#F7FAFF" font-size="24" font-weight="750" letter-spacing="-0.5">Paper-Figures</text>
     <text x="172" y="53" fill="#8EA6C8" font-size="13.5" font-weight="500">/  Reproducible Journal-Ready Visualization CLI &amp; Agent Skill</text>
 
-    <text x="0" y="80" fill="#BBD0EA" font-size="13">严格基于真实 CSV / JSON 数据输出校验通过的 PDF + SVG + 300-DPI PNG 三件套，内置 IEEE / Nature / Elsevier / ACM 预设。</text>
+    <text x="0" y="80" fill="#BBD0EA" font-size="13">Deterministic PDF + SVG + 300-DPI PNG triplets rendered strictly from real CSV / JSON data, with IEEE, Nature, Elsevier &amp; ACM presets.</text>
 
     <g transform="translate(0 102)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
-      <text x="0" y="12" fill="#89A2C4">Python · Matplotlib · Deterministic Contract · IEEE / Nature / Elsevier / ACM · MIT</text>
+      <text x="0" y="12" fill="#89A2C4">Python · Matplotlib · Deterministic Output Contract · IEEE / Nature / Elsevier / ACM · MIT</text>
     </g>
   </g>
 
-  <!-- Right mini scientific plot schematic + open cue -->
   <g transform="translate(888 22)">
     <rect width="280" height="112" rx="12" fill="#0C172B" stroke="#263E64" stroke-width="1"/>
-    <!-- Axes -->
     <path d="M26 84 H254 M26 84 V22" stroke="#536F96" stroke-width="1.2"/>
-    <!-- Faint grid -->
     <path d="M26 62 H254 M26 40 H254" stroke="#243A5C" stroke-width="0.7" stroke-dasharray="3 3"/>
-    <!-- Curve 1 (real data) -->
     <path d="M30 74 C68 72, 92 48, 134 52 C176 56, 206 30, 248 28" fill="none" stroke="url(#curveGrad)" stroke-width="2.6" stroke-linecap="round"/>
-    <!-- Curve 2 (baseline) -->
     <path d="M30 79 C76 76, 114 66, 158 63 C196 60, 224 49, 248 47" fill="none" stroke="#E04545" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/>
     <circle cx="134" cy="52" r="3" fill="#6CE0D4"/>
     <circle cx="248" cy="28" r="3.2" fill="#8AA8FF"/>

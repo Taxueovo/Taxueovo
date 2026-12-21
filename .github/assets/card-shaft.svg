@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="284" viewBox="0 0 590 284" role="img" aria-labelledby="title desc">
-  <title id="title">Shaft-Machining-Planner — RAG-Grounded Machining Agent</title>
-  <desc id="desc">Clickable project card for Shaft-Machining-Planner, a LangGraph and RAG process planning agent for motor shafts.</desc>
+  <title id="title">Shaft-Machining-Planner — RAG-Grounded Task Agent</title>
+  <desc id="desc">Pure-English clickable project card for Shaft-Machining-Planner, a LangGraph and RAG process planning agent for motor shafts.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#080E1B"/>
@@ -15,31 +15,27 @@
   <rect x="0.5" y="0.5" width="589" height="283" rx="18" fill="url(#bg)" stroke="#263B5E" stroke-width="1.2"/>
   <rect width="590" height="284" rx="18" fill="url(#goldGlow)"/>
 
-  <!-- Top-right stepped motor shaft blueprint icon -->
   <g transform="translate(504 26)" fill="none" stroke="#E6C27A" stroke-width="1.5" opacity="0.82">
     <path d="M4 18 H14 V10 H36 V6 H48 V10 H56 V18 H64 V26 H56 V34 H48 V38 H36 V34 H14 V26 H4 Z" stroke-linejoin="round"/>
     <line x1="0" y1="22" x2="68" y2="22" stroke="#6F9CFF" stroke-width="0.9" stroke-dasharray="4 3"/>
   </g>
 
   <g transform="translate(28 28)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
-    <!-- Status tag -->
-    <rect width="132" height="22" rx="5" fill="#231D12" stroke="#9A7B40" stroke-width="0.9"/>
+    <rect width="154" height="22" rx="5" fill="#231D12" stroke="#9A7B40" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="3" fill="#E6C27A"/>
-    <text x="23" y="15" fill="#F5DC9F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC · AGENT</text>
+    <text x="23" y="15" fill="#F5DC9F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">PUBLIC · TASK AGENT</text>
 
-    <!-- Title & Bilingual subtitle -->
     <text x="0" y="56" fill="#F7FAFF" font-size="24" font-weight="750" letter-spacing="-0.5">Shaft-Machining-Planner</text>
-    <text x="0" y="80" fill="#A9BEDB" font-size="13">面向电机轴加工工艺规划的生产级 LangGraph + RAG Agent</text>
+    <text x="0" y="80" fill="#A9BEDB" font-size="12.5">Production-grade LangGraph &amp; RAG process-planning agent for motor shafts</text>
 
     <line x1="0" y1="98" x2="534" y2="98" stroke="#22324F" stroke-width="1"/>
 
-    <!-- Engineering highlights -->
     <g transform="translate(0 120)" font-size="12.5" fill="#CFDEF2">
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 -7)" fill="#E6C27A"/>
       <text x="15" y="0">Geometry-in, verified machining route &amp; Excel process card out</text>
 
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 17)" fill="#6F9CFF"/>
-      <text x="15" y="24">LangGraph orchestration grounded in handbooks &amp; case RAG</text>
+      <text x="15" y="24">LangGraph orchestration grounded in handbooks &amp; case-base RAG</text>
 
       <path d="M3 0 L6 3.5 L3 7 L0 3.5 Z" transform="translate(0 41)" fill="#6CE0D4"/>
       <text x="15" y="48">Keyway, spline, gear, bore &amp; taper routing with capability filters</text>
@@ -48,7 +44,6 @@
       <text x="15" y="72">Rule-based verification &amp; optional human-in-the-loop review</text>
     </g>
 
-    <!-- Bottom stack strip + open arrow -->
     <g transform="translate(0 218)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
       <text x="0" y="14" fill="#89A2C4">Python · FastAPI · LangGraph · ChromaDB · Jinja2</text>
       <text x="534" y="14" text-anchor="end" fill="#E6C27A" font-weight="700">OPEN REPO →</text>

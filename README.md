@@ -1,22 +1,22 @@
 <!--
   Profile README · github.com/Taxueovo
-  Art-directed Heart-Moon Astrolabe × Precision Engineering Portfolio (zero emojis)
+  Pure-English AI Agent Systems & Autonomous Companion Architecture Portfolio (zero emojis)
 -->
 
 <p align="center">
-  <img src=".github/assets/hero-lunar-fox.svg" width="100%" alt="Taxueovo — Heart-Moon Astrolabe & AI Agent Systems" />
+  <img src=".github/assets/hero-hsin.svg" width="100%" alt="Taxueovo — AI Agent Systems, Autonomous & Companion Agent Engineering" />
 </p>
 
 <p align="center">
-  <img src=".github/assets/stack-blueprint.svg" width="100%" alt="01 / Technical Architecture & Stack Blueprint" />
+  <img src=".github/assets/stack-blueprint.svg" width="100%" alt="01 / Agent Architecture & Engineering Stack" />
 </p>
 
 <p align="center">
-  <img src=".github/assets/section-systems.svg" width="100%" alt="02 / Selected Systems & Research" />
+  <img src=".github/assets/section-systems.svg" width="100%" alt="02 / Selected Agent Systems & Research" />
 </p>
 
 <p align="center">
-  <img src=".github/assets/card-hsin.svg" width="49%" alt="Hsin — Private Host-Resident Personal Agent Runtime" />
+  <img src=".github/assets/card-hsin.svg" width="49%" alt="Hsin — Private Autonomous Companion Agent Runtime" />
   <a href="https://github.com/Taxueovo/Shaft-Machining-Planner"><img src=".github/assets/card-shaft.svg" width="49%" alt="Shaft-Machining-Planner — Motor-Shaft Process Planning Agent" /></a>
 </p>
 
