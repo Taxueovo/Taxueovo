@@ -5,7 +5,7 @@
     <text x="0" y="6" fill="#F5F5F7" font-size="38" font-weight="650" letter-spacing="-1.2">Hsin</text>
     <text x="344" y="-8" fill="#B2B6C0" font-size="18" font-weight="400">Host-resident autonomous companion agent with native MCP,</text>
     <text x="344" y="19" fill="#B2B6C0" font-size="18" font-weight="400">hybrid episodic memory, local Qwen3-TTS SFT, and gated self-healing.</text>
-    <text x="344" y="49" fill="#6F7480" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Python, asyncio, MCP, SQLite FTS5, BGE, Qwen3-TTS, PySide6</text>
+    <text x="344" y="49" fill="#6F7480" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Host Harness, Native MCP, FTS5 + BGE, Qwen3-TTS BF16 SFT, SenseVoice ONNX, WinRT OCR, Playwright CDP</text>
     <text x="1168" y="-4" text-anchor="end" fill="#E05A54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.6">PRIVATE</text>
   </g>
   <line x1="16" y1="133" x2="1184" y2="133" stroke="#1C1E26" stroke-width="1"/>

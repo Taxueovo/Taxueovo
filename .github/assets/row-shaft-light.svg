@@ -5,7 +5,7 @@
     <text x="0" y="0" fill="#141518" font-size="25" font-weight="600" letter-spacing="-0.6">Shaft-Machining-Planner</text>
     <text x="344" y="-4" fill="#4B4F59" font-size="17.5" font-weight="400">RAG-grounded LangGraph agent turning motor-shaft geometry</text>
     <text x="344" y="22" fill="#4B4F59" font-size="17.5" font-weight="400">into verified machining routes and exportable process cards.</text>
-    <text x="344" y="51" fill="#7B808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Python, FastAPI, LangGraph, ChromaDB, Jinja2</text>
+    <text x="344" y="51" fill="#7B808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">LangGraph interrupt/resume, ChromaDB RAG, Sentence-Transformers, Capability Verifier, SQLite State</text>
     <text x="1168" y="-2" text-anchor="end" fill="#4B4F59" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="1.4">GITHUB ↗</text>
   </g>
   <line x1="16" y1="117" x2="1184" y2="117" stroke="#ECEEF2" stroke-width="1"/>
