@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="134" viewBox="0 0 1200 134" role="img" aria-labelledby="title desc">
+  <title id="title">Hsin - Private Autonomous Companion Agent</title>
+  <desc id="desc">Host-resident autonomous companion agent with native MCP, hybrid episodic memory, local Qwen3-TTS SFT, and regression-gated self-healing.</desc>
+  <g transform="translate(16 46)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="6" fill="#141518" font-size="38" font-weight="650" letter-spacing="-1.2">Hsin</text>
+    <text x="344" y="-8" fill="#4B4F59" font-size="18" font-weight="400">Host-resident autonomous companion agent with native MCP,</text>
+    <text x="344" y="19" fill="#4B4F59" font-size="18" font-weight="400">hybrid episodic memory, local Qwen3-TTS SFT, and gated self-healing.</text>
+    <text x="344" y="49" fill="#7B808C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Python, asyncio, MCP, SQLite FTS5, BGE, Qwen3-TTS, PySide6</text>
+    <text x="1168" y="-4" text-anchor="end" fill="#C43832" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.6">PRIVATE</text>
+  </g>
+  <line x1="16" y1="133" x2="1184" y2="133" stroke="#ECEEF2" stroke-width="1"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-labelledby="title desc">
+  <title id="title">Prepreg-Fiber-Orientation</title>
+  <desc id="desc">Carbon-fiber orientation regression with ConvNeXt, DINOv3, annular FFT, and uncertainty estimation.</desc>
+  <g transform="translate(16 32)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" fill="#E6E8EE" font-size="15.5" font-weight="550">Prepreg-Fiber-Orientation</text>
+    <text x="260" y="0" fill="#7C808B" font-size="15">Carbon-fiber orientation regression with ConvNeXt, DINOv3, annular FFT, and uncertainty</text>
+    <text x="1168" y="0" text-anchor="end" fill="#7C808B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.2">GITHUB ↗</text>
+  </g>
+</svg>

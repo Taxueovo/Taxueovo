@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-labelledby="title">
+  <title id="title">Taxueovo Footer</title>
+  <line x1="16" y1="14" x2="1184" y2="14" stroke="#262932" stroke-width="1"/>
+  <g transform="translate(16 42)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">
+    <text x="0" y="0" fill="#7C808B" font-weight="600">TAXUEOVO</text>
+    <text x="1168" y="0" text-anchor="end" fill="#7C808B">DALIAN, CHINA  /  OPEN TO COLLABORATION</text>
+  </g>
+</svg>

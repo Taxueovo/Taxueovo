@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Core Stack</title>
+  <desc id="desc">Primary AI agent engineering stack followed by companion speech interfaces and supporting foundation.</desc>
+  <line x1="16" y1="16" x2="1184" y2="16" stroke="#262932" stroke-width="1"/>
+  <g transform="translate(16 52)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" fill="#7F8490" font-size="13" font-weight="600" letter-spacing="2.8">CORE STACK</text>
+
+    <g transform="translate(0 42)">
+      <text x="0" y="0" fill="#E6E8EE" font-size="16" font-weight="600">Agent Systems</text>
+      <text x="260" y="0" fill="#E6E8EE" font-size="16.5" font-weight="450">Host Harnesses, LangGraph, MCP, Autonomous Loops, SQLite FTS5, BGE, ChromaDB, Playwright CDP</text>
+
+      <text x="0" y="40" fill="#E6E8EE" font-size="16" font-weight="600">Companion &amp; Speech</text>
+      <text x="260" y="40" fill="#B2B6C0" font-size="16" font-weight="400">Qwen3-TTS BF16 LoRA SFT, SenseVoice ONNX, Desktop Co-Presence, PySide6, Electron</text>
+
+      <text x="0" y="80" fill="#7C808B" font-size="14.5" font-weight="500">Foundation &amp; Viz</text>
+      <text x="260" y="80" fill="#7C808B" font-size="14.5" font-weight="400">PyTorch 2.x, ConvNeXt, DINOv3, FastAPI, TypeScript, React 19, Cloudflare Workers, Matplotlib, Blender</text>
+    </g>
+  </g>
+</svg>

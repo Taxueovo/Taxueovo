@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-labelledby="title desc">
+  <title id="title">Paper-Figures</title>
+  <desc id="desc">Deterministic PDF, SVG, and 300-DPI PNG figure CLI and agent skill for academic journals.</desc>
+  <g transform="translate(16 32)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" fill="#E6E8EE" font-size="15.5" font-weight="550">Paper-Figures</text>
+    <text x="260" y="0" fill="#7C808B" font-size="15">Deterministic PDF, SVG, and 300-DPI PNG figure CLI and agent skill for academic journals</text>
+    <text x="1168" y="0" text-anchor="end" fill="#7C808B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.2">GITHUB ↗</text>
+  </g>
+</svg>

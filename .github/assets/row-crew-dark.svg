@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="114" viewBox="0 0 1200 114" role="img" aria-labelledby="title desc">
+  <title id="title">Sharable-Agent-Crew</title>
+  <desc id="desc">Edge platform for building, watching, and sharing Planner and Workers AI agent teams.</desc>
+  <g transform="translate(16 40)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" fill="#F5F5F7" font-size="25" font-weight="600" letter-spacing="-0.6">Sharable-Agent-Crew</text>
+    <text x="344" y="-4" fill="#B2B6C0" font-size="17.5" font-weight="400">Edge platform for composing Planner and Workers agent teams,</text>
+    <text x="344" y="22" fill="#B2B6C0" font-size="17.5" font-weight="400">watching live execution, and sharing immutable runs via access code.</text>
+    <text x="344" y="51" fill="#6F7480" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">TypeScript, React 19, Vite, Cloudflare Workers, D1</text>
+    <text x="1168" y="-2" text-anchor="end" fill="#A2A7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="1.4">GITHUB ↗</text>
+  </g>
+</svg>

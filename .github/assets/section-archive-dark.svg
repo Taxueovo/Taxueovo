@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-labelledby="title">
+  <title id="title">Research and Tooling</title>
+  <line x1="16" y1="12" x2="1184" y2="12" stroke="#262932" stroke-width="1"/>
+  <g transform="translate(16 42)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" fill="#7F8490" font-size="13" font-weight="600" letter-spacing="2.8">RESEARCH &amp; TOOLING</text>
+  </g>
+</svg>
