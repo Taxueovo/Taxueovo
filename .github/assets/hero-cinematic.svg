@@ -26,15 +26,20 @@
     <rect width="1200" height="460" fill="url(#bottomFade)"/>
 
     <!-- Right Editorial Copy Column -->
-    <g transform="translate(612 108)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-      <text x="0" y="0" fill="#E2B87E" font-size="13" font-weight="600" letter-spacing="3.2">AI AGENT SYSTEMS ENGINEERING</text>
+    <g transform="translate(612 118)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+      <text x="0" y="0" fill="#E2B87E" font-size="13" font-weight="600" letter-spacing="3.2">AI AGENT SYSTEMS</text>
       <text x="-3" y="76" fill="#F5F5F7" font-size="68" font-weight="650" letter-spacing="-2.4">Taxueovo</text>
 
-      <text x="0" y="132" fill="#D5D7DF" font-size="20.5" font-weight="400">Engineering autonomous AI agents,</text>
-      <text x="0" y="164" fill="#D5D7DF" font-size="20.5" font-weight="400">production multi-agent workflows,</text>
-      <text x="0" y="196" fill="#B7BAC4" font-size="20.5" font-weight="400">and long-horizon companion runtimes.</text>
+      <text x="0" y="134" fill="#DCDEE5" font-size="21.5" font-weight="400">Building autonomous, multi-agent,</text>
+      <text x="0" y="166" fill="#B7BAC4" font-size="21.5" font-weight="400">and companion AI systems.</text>
 
-      <text x="0" y="252" fill="#8C909B" font-size="14" font-weight="450">M.Eng Candidate, Dalian University of Technology (2027)</text>
+      <line x1="0" y1="204" x2="380" y2="204" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+
+      <text x="0" y="234" font-size="14.5">
+        <tspan fill="#E6E8EE" font-weight="550">Incoming at Xiaomi</tspan>
+        <tspan fill="#6E727D" dx="12">/</tspan>
+        <tspan fill="#8C909B" font-weight="450" dx="12">M.Eng at DUT, 2027</tspan>
+      </text>
     </g>
   </g>
 
