@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src=".github/assets/hero-cinematic.svg?v=4" width="100%" alt="Taxueovo - AI Agent Systems Engineering" />
+  <img src=".github/assets/hero-cinematic-v5.svg" width="100%" alt="Taxueovo - AI Agent Systems Engineering" />
 </p>
 
 <p align="center">
@@ -14,19 +14,19 @@
     <img src=".github/assets/section-agents-dark.svg" width="100%" alt="Selected Agent Systems" />
   </picture><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-hsin-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-hsin-light.svg?v=2" />
-    <img src=".github/assets/row-hsin-dark.svg?v=2" width="100%" alt="Hsin - Private Autonomous Companion Agent" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-hsin-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-hsin-v2-light.svg" />
+    <img src=".github/assets/row-hsin-v2-dark.svg" width="100%" alt="Hsin - Private Autonomous Companion Agent" />
   </picture><br />
   <a href="https://github.com/Taxueovo/Shaft-Machining-Planner"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-shaft-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-shaft-light.svg?v=2" />
-    <img src=".github/assets/row-shaft-dark.svg?v=2" width="100%" alt="Shaft-Machining-Planner" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-shaft-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-shaft-v2-light.svg" />
+    <img src=".github/assets/row-shaft-v2-dark.svg" width="100%" alt="Shaft-Machining-Planner" />
   </picture></a><br />
   <a href="https://github.com/Taxueovo/Sharable-Agent-Crew"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-crew-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-crew-light.svg?v=2" />
-    <img src=".github/assets/row-crew-dark.svg?v=2" width="100%" alt="Sharable-Agent-Crew" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-crew-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-crew-v2-light.svg" />
+    <img src=".github/assets/row-crew-v2-dark.svg" width="100%" alt="Sharable-Agent-Crew" />
   </picture></a>
 </p>
 

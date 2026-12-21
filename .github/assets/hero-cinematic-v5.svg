@@ -25,6 +25,17 @@
     <rect width="1200" height="460" fill="url(#cineVeil)"/>
     <rect width="1200" height="460" fill="url(#bottomFade)"/>
 
+    <!-- Top-Right Official-Geometry Xiaomi Squircle Logo -->
+    <g transform="translate(1126 28)" opacity="0.95">
+      <path d="M 42.00,21.00 L 41.95,25.13 L 41.79,27.54 L 41.52,29.53 L 41.15,31.27 L 40.67,32.83 L 40.08,34.23 L 39.38,35.50 L 38.58,36.64 L 37.67,37.67 L 36.64,38.58 L 35.50,39.38 L 34.23,40.08 L 32.83,40.67 L 31.27,41.15 L 29.53,41.52 L 27.54,41.79 L 25.13,41.95 L 21.00,42.00 L 16.87,41.95 L 14.46,41.79 L 12.47,41.52 L 10.73,41.15 L 9.17,40.67 L 7.77,40.08 L 6.50,39.38 L 5.36,38.58 L 4.33,37.67 L 3.42,36.64 L 2.62,35.50 L 1.92,34.23 L 1.33,32.83 L 0.85,31.27 L 0.48,29.53 L 0.21,27.54 L 0.05,25.13 L 0.00,21.00 L 0.05,16.87 L 0.21,14.46 L 0.48,12.47 L 0.85,10.73 L 1.33,9.17 L 1.92,7.77 L 2.62,6.50 L 3.42,5.36 L 4.33,4.33 L 5.36,3.42 L 6.50,2.62 L 7.77,1.92 L 9.17,1.33 L 10.73,0.85 L 12.47,0.48 L 14.46,0.21 L 16.87,0.05 L 21.00,0.00 L 25.13,0.05 L 27.54,0.21 L 29.53,0.48 L 31.27,0.85 L 32.83,1.33 L 34.23,1.92 L 35.50,2.62 L 36.64,3.42 L 37.67,4.33 L 38.58,5.36 L 39.38,6.50 L 40.08,7.77 L 40.67,9.17 L 41.15,10.73 L 41.52,12.47 L 41.79,14.46 L 41.95,16.87 Z" fill="#FF6900"/>
+      <!-- Official 'm' outer arch (sharp left, smooth rounded top-right) -->
+      <path d="M9.6 28.6 V13.6 H22.4 C24.9 13.6 26.6 15.3 26.6 17.8 V28.6 H22.9 V18.5 C22.9 17.5 22.2 16.9 21.2 16.9 H13.3 V28.6 Z" fill="#FFFFFF"/>
+      <!-- Center vertical leg of 'm' -->
+      <rect x="16.3" y="20.0" width="3.6" height="8.6" fill="#FFFFFF"/>
+      <!-- Right vertical bar 'i' -->
+      <rect x="29.4" y="13.6" width="3.7" height="15.0" fill="#FFFFFF"/>
+    </g>
+
     <!-- Right Editorial Copy Column -->
     <g transform="translate(612 118)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
       <text x="0" y="0" fill="#E2B87E" font-size="13" font-weight="600" letter-spacing="3.2">AI AGENT SYSTEMS</text>
