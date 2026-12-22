@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="314" viewBox="0 0 360 314" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Core Stack — LangGraph, MCP, SQLite FTS5, BGE, ChromaDB, Playwright CDP · Qwen3-TTS BF16 LoRA, SenseVoice ONNX, PySide6, Electron · PyTorch, ConvNeXt, DINOv3, FastAPI, TypeScript, React, Matplotlib, Blender</title>
+  <style>
+    .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
+    @media (prefers-color-scheme: dark){.title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}}
+  </style>
+  <line x1="4" x2="356" y1="4" y2="4" class="rule"/>
+  <text x="4" y="34" class="soft" font-size="13.2" font-weight="650" letter-spacing="1.9">CORE STACK</text>
+  <text x="4" y="73" class="title" font-size="17.5" font-weight="600">Agent Systems</text>
+  <text x="4" y="98" class="body" font-size="16" font-weight="400">LangGraph, MCP, SQLite FTS5, BGE,</text>
+  <text x="4" y="119" class="body" font-size="16" font-weight="400">ChromaDB, Playwright CDP</text>
+  <text x="4" y="164" class="title" font-size="17.5" font-weight="600">Companion &amp; Speech</text>
+  <text x="4" y="189" class="body" font-size="16" font-weight="400">Qwen3-TTS, LoRA, SenseVoice ONNX,</text>
+  <text x="4" y="210" class="body" font-size="16" font-weight="400">PySide6, Electron</text>
+  <text x="4" y="255" class="title" font-size="17.5" font-weight="600">Foundation &amp; Viz</text>
+  <text x="4" y="280" class="body" font-size="16" font-weight="400">PyTorch, ConvNeXt, DINOv3, FastAPI,</text>
+  <text x="4" y="301" class="body" font-size="16" font-weight="400">TypeScript, React, Matplotlib, Blender</text>
+</svg>

@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118" role="img" aria-labelledby="title desc">
-  <title id="title">Shaft-Machining-Planner</title>
-  <desc id="desc">RAG-grounded LangGraph agent turning motor-shaft geometry into verified machining routes and Excel process cards.</desc>
-  <g transform="translate(16 40)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-    <text x="0" y="0" fill="#F5F5F7" font-size="25" font-weight="600" letter-spacing="-0.6">Shaft-Machining-Planner</text>
-    <text x="344" y="-4" fill="#B2B6C0" font-size="17.5" font-weight="400">RAG-grounded LangGraph agent turning motor-shaft geometry</text>
-    <text x="344" y="22" fill="#B2B6C0" font-size="17.5" font-weight="400">into verified machining routes and exportable process cards.</text>
-    <text x="344" y="51" fill="#6F7480" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">LangGraph interrupt/resume, ChromaDB RAG, Sentence-Transformers, Capability Verifier, SQLite State</text>
-    <text x="1168" y="-2" text-anchor="end" fill="#A2A7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="1.4">GITHUB ↗</text>
-  </g>
-  <line x1="16" y1="117" x2="1184" y2="117" stroke="#1C1E26" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="138" viewBox="0 0 1200 138" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Shaft-Machining-Planner — Plans machining routes from shaft geometry, checks machines and tools, and exports Excel process cards.</title>
+  <style>
+    .title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}
+  </style>
+  <text x="16" y="49" class="title" font-size="25.5" font-weight="600" letter-spacing="-0.65">Shaft-Machining-Planner</text>
+  <text x="360" y="43" class="body" font-size="20" font-weight="400">Plans machining routes from shaft geometry, checks</text>
+  <text x="360" y="72" class="body" font-size="20" font-weight="400">machines and tools, and exports Excel process cards.</text>
+  <text x="360" y="106" class="soft" font-size="15.5" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">LangGraph   /   ChromaDB RAG   /   SQLite   /   Human review</text>
+  <text x="1184" y="43" class="soft" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">GITHUB ↗</text>
+  <line x1="16" x2="1184" y1="136" y2="136" class="hair"/>
 </svg>

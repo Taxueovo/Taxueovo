@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="89" viewBox="0 0 360 89" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Email Taxueovo at shentongyuan02@gmail.com — Dalian, China</title>
+  <style>
+    .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
+    @media (prefers-color-scheme: dark){.title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}}
+  </style>
+  <line x1="4" x2="356" y1="4" y2="4" class="rule"/>
+  <text x="4" y="36" class="soft" font-size="13" font-weight="650" letter-spacing="1.45" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">TAXUEOVO</text>
+  <text x="356" y="36" class="soft" font-size="13" font-weight="450" letter-spacing="1.25" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">DALIAN, CHINA</text>
+  <text x="4" y="72" class="body" font-size="17" font-weight="500" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">shentongyuan02@gmail.com ↗</text>
+</svg>

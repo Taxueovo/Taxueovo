@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Engineering Notes</title>
+  <style>
+    .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
+  </style>
+  <line x1="16" x2="1184" y1="10" y2="10" class="rule"/>
+  <text x="16" y="50" class="soft" font-size="15.25" font-weight="650" letter-spacing="2.9">ENGINEERING NOTES</text>
+</svg>

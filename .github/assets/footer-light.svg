@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-labelledby="title">
-  <title id="title">Taxueovo Footer</title>
-  <line x1="16" y1="14" x2="1184" y2="14" stroke="#E2E4E9" stroke-width="1"/>
-  <g transform="translate(16 42)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">
-    <text x="0" y="0" fill="#6D727E" font-weight="600">TAXUEOVO</text>
-    <text x="1168" y="0" text-anchor="end" fill="#6D727E">DALIAN, CHINA  /  OPEN TO COLLABORATION</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Email Taxueovo at shentongyuan02@gmail.com — Dalian, China</title>
+  <style>
+    .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
+  </style>
+  <line x1="16" x2="1184" y1="10" y2="10" class="rule"/>
+  <text x="16" y="53" class="soft" font-size="15" font-weight="600" letter-spacing="1.65" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">TAXUEOVO</text>
+  <text x="1184" y="53" class="soft" font-size="15" font-weight="500" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">DALIAN, CHINA</text>
+  <text x="294" y="53" class="body" font-size="17" font-weight="500" letter-spacing="0.15" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">shentongyuan02@gmail.com ↗</text>
 </svg>

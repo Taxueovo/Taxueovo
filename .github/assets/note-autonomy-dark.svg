@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">When Should an Autonomous Agent Act?</title>
+  <style>
+    .title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}
+  </style>
+  <text x="16" y="38" class="soft" font-size="15" font-weight="500" letter-spacing="1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">02   /   AUTONOMY</text>
+  <text x="294" y="38" class="title" font-size="22" font-weight="550" letter-spacing="-0.25">When Should an Autonomous Agent Act?</text>
+  <text x="1184" y="38" class="soft" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">READ ↗</text>
+</svg>

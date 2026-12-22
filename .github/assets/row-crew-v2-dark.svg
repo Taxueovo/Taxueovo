@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="114" viewBox="0 0 1200 114" role="img" aria-labelledby="title desc">
-  <title id="title">Sharable-Agent-Crew</title>
-  <desc id="desc">Edge platform for building, watching, and sharing Planner and Workers AI agent teams.</desc>
-  <g transform="translate(16 40)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-    <text x="0" y="0" fill="#F5F5F7" font-size="25" font-weight="600" letter-spacing="-0.6">Sharable-Agent-Crew</text>
-    <text x="344" y="-4" fill="#B2B6C0" font-size="17.5" font-weight="400">Edge platform for composing Planner and Workers agent teams,</text>
-    <text x="344" y="22" fill="#B2B6C0" font-size="17.5" font-weight="400">watching live execution, and sharing immutable runs via access code.</text>
-    <text x="344" y="51" fill="#6F7480" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Planner-Workers Orchestrator, Cloudflare Workers, D1 + Drizzle, Immutable Publishing, Signed Sessions</text>
-    <text x="1168" y="-2" text-anchor="end" fill="#A2A7B4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="1.4">GITHUB ↗</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="122" viewBox="0 0 1200 122" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Sharable-Agent-Crew — Build a team of agents, follow their work live, and share a version others can run without changing the team.</title>
+  <style>
+    .title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}
+  </style>
+  <text x="16" y="49" class="title" font-size="25.5" font-weight="600" letter-spacing="-0.65">Sharable-Agent-Crew</text>
+  <text x="360" y="43" class="body" font-size="20" font-weight="400">Build a team of agents, follow their work live, and share</text>
+  <text x="360" y="72" class="body" font-size="20" font-weight="400">a version others can run without changing the team.</text>
+  <text x="360" y="106" class="soft" font-size="15.5" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">Planner + Workers   /   Cloudflare Workers   /   D1 + Drizzle</text>
+  <text x="1184" y="43" class="soft" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">GITHUB ↗</text>
 </svg>

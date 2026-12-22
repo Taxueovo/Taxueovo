@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="104" viewBox="0 0 360 104" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+  <title id="title">Designing Long-Term Memory for Companion Agents</title>
+  <style>
+    .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
+    @media (prefers-color-scheme: dark){.title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}}
+  </style>
+  <text x="4" y="23" class="soft" font-size="12.5" font-weight="500" letter-spacing="1" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">01   /   MEMORY</text>
+  <text x="356" y="23" class="soft" font-size="12.5" font-weight="600" letter-spacing="1" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">READ ↗</text>
+  <text x="4" y="55" class="title" font-size="19.5" font-weight="550" letter-spacing="-0.35">Designing Long-Term Memory</text>
+  <text x="4" y="79" class="title" font-size="19.5" font-weight="550" letter-spacing="-0.35">for Companion Agents</text>
+</svg>

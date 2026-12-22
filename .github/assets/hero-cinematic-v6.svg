@@ -38,18 +38,18 @@
 
     <!-- Right Editorial Copy Column -->
     <g transform="translate(612 118)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-      <text x="0" y="0" fill="#E2B87E" font-size="13" font-weight="600" letter-spacing="3.2">AI AGENT SYSTEMS</text>
+      <text x="0" y="0" fill="#E2B87E" font-size="14.5" font-weight="600" letter-spacing="3.2">AI AGENT SYSTEMS</text>
       <text x="-3" y="76" fill="#F5F5F7" font-size="68" font-weight="650" letter-spacing="-2.4">Taxueovo</text>
 
       <text x="0" y="134" fill="#DCDEE5" font-size="21.5" font-weight="400">Building autonomous, multi-agent,</text>
       <text x="0" y="166" fill="#B7BAC4" font-size="21.5" font-weight="400">and companion AI systems.</text>
 
-      <line x1="0" y1="204" x2="380" y2="204" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+      <line x1="0" y1="204" x2="437" y2="204" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
 
-      <text x="0" y="234" font-size="14.5">
-        <tspan fill="#E6E8EE" font-weight="550">AI Agent Engineer at Xiaomi</tspan>
+      <text x="0" y="234" font-size="17">
+        <tspan fill="#E6E8EE" font-weight="550">Incoming AI Agent Engineer at Xiaomi</tspan>
         <tspan fill="#6E727D" dx="12">/</tspan>
-        <tspan fill="#8C909B" font-weight="450" dx="12">2027</tspan>
+        <tspan fill="#B5B9C4" font-weight="450" dx="12">2027</tspan>
       </text>
     </g>
   </g>
