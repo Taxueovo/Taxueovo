@@ -15,26 +15,22 @@
     <img src=".github/assets/section-agents-dark.svg" width="100%" alt="Selected Agent Systems" />
   </picture><br />
   <a href="https://github.com/Taxueovo/Taxueovo/blob/main/HSIN.md"><picture>
-    <source media="(max-width: 900px)" srcset=".github/assets/row-hsin-compact.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-hsin-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-hsin-light.svg" />
-    <img src=".github/assets/row-hsin-dark.svg" width="100%" alt="Hsin — Private project overview. A desktop companion who remembers little things and picks up a conversation where you left off." />
+    <source media="(max-width: 900px)" srcset=".github/assets/project-memory-compact.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-memory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-memory-light.svg" />
+    <img src=".github/assets/project-memory-dark.svg" width="100%" alt="Hsin — Private project overview. A desktop companion who remembers little things and picks up a conversation where you left off. Hsin writes in her journal with a brush. A plum blossom on the page matches one in an old letter." />
   </picture></a><br />
-  <a href="https://github.com/Taxueovo/Taxueovo/blob/main/HSIN.md#a-fox-in-the-palm-of-her-hand"><img src=".github/assets/hsin/palm-fox.webp" alt="A fox in the palm of her hand — Hsin holds a little fox she made from a tuft of fur." width="48%" /></a>&ensp;<a href="https://github.com/Taxueovo/Taxueovo/blob/main/HSIN.md#one-lantern-among-thousands"><img src=".github/assets/hsin/lantern.webp" alt="One lantern among thousands — Hsin sets a stranded paper lantern drifting back into the light." width="48%" /></a>
-</p>
-
-<p align="center">
   <a href="https://github.com/Taxueovo/Shaft-Machining-Planner"><picture>
-    <source media="(max-width: 900px)" srcset=".github/assets/row-shaft-v2-compact.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-shaft-v2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-shaft-v2-light.svg" />
-    <img src=".github/assets/row-shaft-v2-dark.svg" width="100%" alt="Shaft-Machining-Planner — Plans machining routes from shaft geometry, checks machines and tools, and exports Excel process cards." />
+    <source media="(max-width: 900px)" srcset=".github/assets/project-shaft-compact.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-shaft-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-shaft-light.svg" />
+    <img src=".github/assets/project-shaft-dark.svg" width="100%" alt="Shaft-Machining-Planner — Plans machining routes from shaft geometry, checks machines and tools, and exports Excel process cards. Hsin checks the keyway on a stepped shaft against its drawing." />
   </picture></a><br />
   <a href="https://github.com/Taxueovo/Sharable-Agent-Crew"><picture>
-    <source media="(max-width: 900px)" srcset=".github/assets/row-crew-v2-compact.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-crew-v2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-crew-v2-light.svg" />
-    <img src=".github/assets/row-crew-v2-dark.svg" width="100%" alt="Sharable-Agent-Crew — Build a team of agents, follow their work live, and share a version others can run without changing the team." />
+    <source media="(max-width: 900px)" srcset=".github/assets/project-crew-compact.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-crew-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-crew-light.svg" />
+    <img src=".github/assets/project-crew-dark.svg" width="100%" alt="Sharable-Agent-Crew — Build a team of agents, follow their work live, and share a version others can run without changing the team. Hsin sends three mechanical birds across the city, each carrying a scroll." />
   </picture></a>
 </p>
 
