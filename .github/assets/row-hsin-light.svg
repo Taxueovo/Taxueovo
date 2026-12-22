@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="138" viewBox="0 0 1200 138" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-  <title id="title">Hsin — Private project overview. A desktop companion that recalls past conversations, speaks in a fine-tuned voice, and uses tools via MCP.</title>
+  <title id="title">Hsin — Private project overview. A desktop companion who remembers little things and picks up a conversation where you left off.</title>
   <style>
     .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
   </style>
   <text x="16" y="56" class="title" font-size="39" font-weight="650" letter-spacing="-1.2">Hsin</text>
-  <text x="360" y="43" class="body" font-size="20" font-weight="400">A desktop companion that recalls past conversations,</text>
-  <text x="360" y="72" class="body" font-size="20" font-weight="400">speaks in a fine-tuned voice, and uses tools via MCP.</text>
-  <text x="360" y="106" class="soft" font-size="15.5" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">SQLite FTS5 + BGE   /   Qwen3-TTS   /   SenseVoice   /   Playwright</text>
+  <text x="360" y="43" class="body" font-size="20" font-weight="400">A desktop companion who remembers little things</text>
+  <text x="360" y="72" class="body" font-size="20" font-weight="400">and picks up a conversation where you left off.</text>
+  <text x="360" y="106" class="soft" font-size="15.5" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">Conversation   /   Memory   /   Voice</text>
   <text x="1184" y="43" class="soft" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">OVERVIEW ↗</text>
   <text x="1184" y="72" class="red" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">PRIVATE</text>
   <line x1="16" x2="1184" y1="136" y2="136" class="hair"/>

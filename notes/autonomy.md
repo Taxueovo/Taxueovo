@@ -2,47 +2,33 @@
 
 # When Should an Autonomous Agent Act?
 
-At 08:42, a user cancels a reminder for 09:00. At 08:43, the desktop goes to sleep. It wakes at 09:07 with an overdue notification in the queue.
+“Remind me to send the figures tomorrow at nine.”
 
-Should the notification appear? A worker that trusts the old queue entry will interrupt the user. A worker that checks the current request can stay quiet.
+Two people have a job in that sentence. The companion will remind me. I will send the figures. If a message with attachments goes out at nine, something has gone badly wrong.
 
-## Give the request a narrow meaning
+## How plans change
 
-In the [Hsin design sketch](../HSIN.md), the request is “Remind me to send the figures.” There are two verbs in that sentence. The companion owns *remind*. The user owns *send*.
+Imagine three versions of the next morning.
 
-For a reminder service, a minimal record would include the intended recipient, the local time and time zone, the permitted action, and a revision number. A reschedule creates a new revision. A cancellation closes the request.
-
-## Treat a queued job as a reason to check
-
-Imagine the queue still contains a wake-up for revision 1. The stored request has since advanced to revision 2. A worker can decide what to do with the old job without consulting a language model.
-
-```python
-def eligible(job, reminder, now):
-    return (
-        job.reminder_id == reminder.id
-        and job.revision == reminder.revision
-        and reminder.state == "scheduled"
-        and reminder.due_at <= now < reminder.expires_at
-    )
-```
-
-This predicate filters stale work. Two workers could still read the same state at once. Before calling the notification service, one worker needs to claim the current revision atomically. A stable delivery key lets a service that supports deduplication recognize a retry after a crash.
-
-There is a second race. A cancellation can arrive after the claim. The interface should distinguish a request that was cancelled from a notification already handed to the operating system. Promising silence after that handoff would be misleading.
-
-## A small test worth keeping
-
-Start with one reminder. Change a single event before the worker wakes.
-
-| Event | Expected behavior |
+| At 08:42 | At 09:00 |
 | --- | --- |
-| Nothing changes | Deliver one reminder within its time window. |
-| The user moves it to 10:00 | Discard the 09:00 job and keep the new one. |
-| The user cancels at 08:42 | Stay quiet, including after a restart. |
-| The same job arrives twice | The second delivery attempt has the same key. |
-| The user asks for a reminder to send a file | The file stays put. |
+| Nothing has changed. | One quiet reminder is enough. |
+| “Give me another hour.” | Wait until ten. |
+| “I sent the plots. You can skip the reminder.” | Leave the morning quiet. |
 
-The quiet case needs an assertion of its own. A transcript that looks perfect can conceal a notification that should never have fired.
+The third case is easy to overlook in a demo. Someone who has already finished the task should be able to forget about it.
+
+## How far does the invitation go?
+
+“Can you help me with the email?” leaves much more open. A useful first question might be, “Would you like a second pair of eyes on the wording, or do you want me to draft it?”
+
+Either answer gives the companion something specific to do. Neither gives it permission to choose the recipients or send a message.
+
+## A test for restraint
+
+Read the original request and the last thing the person said. Then describe the proposed action in plain language. Would the person recognize it as something they asked for?
+
+If the answer is unclear, ask while they can still change the outcome.
 
 ---
 

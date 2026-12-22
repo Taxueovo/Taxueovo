@@ -15,10 +15,10 @@
     <img src=".github/assets/section-agents-dark.svg" width="100%" alt="Selected Agent Systems" />
   </picture><br />
   <a href="https://github.com/Taxueovo/Taxueovo/blob/main/HSIN.md"><picture>
-    <source media="(max-width: 900px)" srcset=".github/assets/row-hsin-v2-compact.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-hsin-v2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-hsin-v2-light.svg" />
-    <img src=".github/assets/row-hsin-v2-dark.svg" width="100%" alt="Hsin — Private project overview. A desktop companion that recalls past conversations, speaks in a fine-tuned voice, and uses tools via MCP." />
+    <source media="(max-width: 900px)" srcset=".github/assets/row-hsin-compact.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-hsin-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-hsin-light.svg" />
+    <img src=".github/assets/row-hsin-dark.svg" width="100%" alt="Hsin — Private project overview. A desktop companion who remembers little things and picks up a conversation where you left off." />
   </picture></a><br />
   <a href="https://github.com/Taxueovo/Shaft-Machining-Planner"><picture>
     <source media="(max-width: 900px)" srcset=".github/assets/row-shaft-v2-compact.svg" />
@@ -36,10 +36,10 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 900px)" srcset=".github/assets/stack-core-compact.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/stack-core-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/stack-core-light.svg" />
-    <img src=".github/assets/stack-core-dark.svg" width="100%" alt="Core Stack — LangGraph, MCP, SQLite FTS5, BGE, ChromaDB, Playwright CDP · Qwen3-TTS BF16 LoRA, SenseVoice ONNX, PySide6, Electron · PyTorch, ConvNeXt, DINOv3, FastAPI, TypeScript, React, Matplotlib, Blender" />
+    <source media="(max-width: 900px)" srcset=".github/assets/stack-public-compact.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/stack-public-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/stack-public-light.svg" />
+    <img src=".github/assets/stack-public-dark.svg" width="100%" alt="Core Stack — LangGraph, ChromaDB, sentence transformers, SQLite · FastAPI, TypeScript, React, Cloudflare Workers, D1, Drizzle · PyTorch, ConvNeXt, DINOv3, Matplotlib, Blender" />
   </picture>
 </p>
 

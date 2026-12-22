@@ -2,7 +2,7 @@
 
 # Designing Long-Term Memory for Companion Agents
 
-Ask a companion, “Which plot did we send?” Now ask it, “Which plot did we almost send?” A search engine can return exactly the same passages for both questions. The answers should be different.
+Ask a companion, “Which plot did we send?” Now ask it, “Which plot did we almost send?” Both questions refer to the same afternoon. The difference is a decision made halfway through it.
 
 ## Keep a correction attached to its subject
 
@@ -17,7 +17,7 @@ Consider this fictional exchange about a paper.
 
 A summary such as “The user prefers simplified plots” loses the distinction between the paper and the slides. Keeping only the latest filename loses the reason the first one was rejected.
 
-A small memory model can keep three things together.
+Three details change the answer.
 
 - **Scope.** The paper, Figure 4. The slide deck has its own scope.
 - **Change.** Version 4 replaced version 3 because the units were wrong.
@@ -25,11 +25,9 @@ A small memory model can keep three things together.
 
 That last distinction matters. Version 4 is the best inference. Verifying the attachment would require a different source.
 
-## Retrieve the episode
+## What counts as remembering?
 
-[Hsin](../HSIN.md) combines SQLite FTS5 with BGE embeddings. These two kinds of search have different strengths here. An exact filename is a useful lexical query. “Which graph had the unit error?” calls for semantic recall.
-
-A retrieval strategy for this case can start from either hit, follow the correction to the other version, and bring the two messages into context in time order. Keep the original wording for the short line that explains the change. It costs little and answers the follow-up question, “Why?”
+“Do you remember the graph with the wrong units?” is an invitation to explain a decision. “Can you tell me which file I attached?” asks for evidence. A companion can answer the first question confidently and still need help with the second.
 
 ## Test the difference
 
@@ -46,4 +44,4 @@ A useful regression test removes the 10:12 message and runs the questions again.
 
 ---
 
-[Hsin overview](../HSIN.md)　·　[Next · When Should an Autonomous Agent Act?](autonomy.md)
+[Back to the profile](https://github.com/Taxueovo)　·　[Next · When Should an Autonomous Agent Act?](autonomy.md)
