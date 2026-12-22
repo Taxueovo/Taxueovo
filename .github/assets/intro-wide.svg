@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
-  <title id="title">Taxueovo - AI Agent Systems Engineering</title>
-  <desc id="desc">Cinematic minimalist GitHub profile hero featuring Hsin and a focus on autonomous and companion AI agent engineering.</desc>
+  <title id="title">Taxueovo, AI Agent Engineer</title>
+  <desc id="desc">Taxueovo, AI Agent Engineer. I build companion agents with long-term memory and industrial agents for process planning. Joining Xiaomi in 2027.</desc>
   <defs>
     <clipPath id="heroClip">
       <rect width="1200" height="460" rx="22"/>
@@ -37,20 +37,15 @@
     </g>
 
     <!-- Right Editorial Copy Column -->
-    <g transform="translate(612 118)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-      <text x="0" y="0" fill="#E2B87E" font-size="14.5" font-weight="600" letter-spacing="3.2">AI AGENT SYSTEMS</text>
-      <text x="-3" y="76" fill="#F5F5F7" font-size="68" font-weight="650" letter-spacing="-2.4">Taxueovo</text>
-
-      <text x="0" y="134" fill="#DCDEE5" font-size="21.5" font-weight="400">Building autonomous, multi-agent,</text>
-      <text x="0" y="166" fill="#B7BAC4" font-size="21.5" font-weight="400">and companion AI systems.</text>
-
-      <line x1="0" y1="204" x2="437" y2="204" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-
-      <text x="0" y="234" font-size="17">
-        <tspan fill="#E6E8EE" font-weight="550">Incoming AI Agent Engineer at Xiaomi</tspan>
-        <tspan fill="#6E727D" dx="12">/</tspan>
-        <tspan fill="#B5B9C4" font-weight="450" dx="12">2027</tspan>
-      </text>
+    <g transform="translate(586 111)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+      <text fill="#E2B87E" font-size="17.5" font-weight="640" letter-spacing="4">TAXUEOVO</text>
+      <text y="73" fill="#F5F5F7" font-size="55" font-weight="660" letter-spacing="-1.6">AI Agent Engineer</text>
+      <g fill="#E1E3E9" font-size="23.5" font-weight="430">
+        <text y="132">I build companion agents with long-term memory</text>
+        <text y="167">and industrial agents for process planning.</text>
+      </g>
+      <line y1="203" x2="490" y2="203" stroke="#FFF" stroke-opacity=".15"/>
+      <text y="245" font-size="19.5" font-weight="520" fill="#D2D5DE">Joining Xiaomi in 2027</text>
     </g>
   </g>
 

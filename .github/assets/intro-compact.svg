@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
-  <title id="title">Taxueovo - AI Agent Systems Engineering</title>
-  <desc id="desc">Cinematic minimalist GitHub profile hero featuring Hsin and a focus on autonomous and companion AI agent engineering.</desc>
+  <title id="title">Taxueovo, AI Agent Engineer</title>
+  <desc id="desc">Taxueovo, AI Agent Engineer. I build companion agents with long-term memory and industrial agents for process planning. Joining Xiaomi in 2027.</desc>
   <defs>
     <clipPath id="heroClip">
       <rect width="720" height="460" rx="22"/>
@@ -36,18 +36,20 @@
       <rect x="29.4" y="13.6" width="3.7" height="15.0" fill="#FFFFFF"/>
     </g>
 
-    <g transform="translate(354 83)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-      <text fill="#E2B87E" font-size="20" font-weight="650" letter-spacing="2.6">AI AGENT SYSTEMS</text>
-      <text x="-3" y="74" fill="#F5F5F7" font-size="66" font-weight="650" letter-spacing="-2.2">Taxueovo</text>
-      <g fill="#DCDEE5" font-size="27">
-        <text y="132">Building autonomous,</text>
-        <text y="170">multi-agent, and</text>
-        <text y="208">companion AI systems.</text>
+    <g transform="translate(350 77)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
+      <text fill="#E2B87E" font-size="22" font-weight="650" letter-spacing="3.4">TAXUEOVO</text>
+      <g fill="#F5F5F7" font-size="53" font-weight="660" letter-spacing="-1.7">
+        <text y="68">AI Agent</text>
+        <text y="121">Engineer</text>
       </g>
-      <line y1="239" x2="307" y2="239" stroke="#FFFFFF" stroke-opacity=".20"/>
-      <g fill="#E6E8EE" font-size="23" font-weight="550">
-        <text y="283">Incoming AI Agent</text>
-        <text y="316">Engineer at Xiaomi <tspan fill="#B5B9C4">/ 2027</tspan></text>
+      <g fill="#E3E4E9" font-size="28" font-weight="435">
+        <text y="177">I build companion</text>
+        <text y="214">and industrial agents.</text>
+      </g>
+      <line y1="250" x2="305" y2="250" stroke="#FFFFFF" stroke-opacity=".2"/>
+      <g fill="#D2D5DE" font-size="25" font-weight="520">
+        <text y="296">Joining Xiaomi</text>
+        <text y="329">in 2027</text>
       </g>
     </g>
   </g>

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="99" viewBox="0 0 360 99" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-  <title id="title">Paper-Figures — Turn research data into journal figures in PDF, SVG, and 300 dpi PNG.</title>
+  <title id="title">Paper Figures — Validates each render and rejects stale or incorrectly sized figures.</title>
   <style>
     .title{fill:#141518}.body{fill:#484F5B}.soft{fill:#626978}.rule{stroke:#DDDFE6}.hair{stroke:#E8EAF0}.red{fill:#BC3933}.gold{fill:#905C23}
     @media (prefers-color-scheme: dark){.title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}}
   </style>
-  <text x="4" y="26" class="title" font-size="18" font-weight="600" letter-spacing="-0.3">Paper-Figures</text>
+  <text x="4" y="26" class="title" font-size="18" font-weight="600" letter-spacing="-0.3">Paper Figures</text>
   <text x="356" y="24" class="soft" font-size="12.5" font-weight="600" letter-spacing="1" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">GITHUB ↗</text>
-  <text x="4" y="55" class="body" font-size="16.5" font-weight="400">Turn research data into journal figures</text>
-  <text x="4" y="77" class="body" font-size="16.5" font-weight="400">in PDF, SVG, and 300 dpi PNG.</text>
+  <text x="4" y="55" class="body" font-size="16.5" font-weight="400">Validates each render and rejects</text>
+  <text x="4" y="77" class="body" font-size="16.5" font-weight="400">stale or incorrectly sized figures.</text>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="57" viewBox="0 0 1200 57" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif">
-  <title id="title">Prepreg-Fiber-Orientation — Estimate fiber angles in microscopy images with ConvNeXt and FFT.</title>
+  <title id="title">Prepreg Fiber Orientation — A dual-branch model fuses spatial and FFT features to estimate fiber angles.</title>
   <style>
     .title{fill:#F5F5F7}.body{fill:#BEC3CC}.soft{fill:#969DAA}.rule{stroke:#30343D}.hair{stroke:#242832}.red{fill:#FA716A}.gold{fill:#E2B87E}
   </style>
-  <text x="16" y="36" class="title" font-size="18.5" font-weight="600" letter-spacing="-0.3">Prepreg-Fiber-Orientation</text>
-  <text x="294" y="36" class="body" font-size="18.5" font-weight="400">Estimate fiber angles in microscopy images with ConvNeXt and FFT.</text>
+  <text x="16" y="36" class="title" font-size="18.5" font-weight="600" letter-spacing="-0.3">Prepreg Fiber Orientation</text>
+  <text x="294" y="36" class="body" font-size="18.5" font-weight="400">A dual-branch model fuses spatial and FFT features to estimate fiber angles.</text>
   <text x="1184" y="36" class="soft" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">GITHUB ↗</text>
 </svg>

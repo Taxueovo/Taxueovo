@@ -1,8 +1,14 @@
 [Taxueovo](https://github.com/Taxueovo)　/　**Private project**
 
-# Hsin · 心
+# Hsin — A General-Purpose AI Companion
 
-Hsin is a private desktop companion inspired by [Hsin from Wuthering Waves](https://wutheringwaves.kurogames.com/en/main/news/detail/5497). We talk by voice or text. She remembers where a story left off, and sometimes she has one of her own to tell.
+I’m building Hsin as a desktop companion with **long-term memory across voice and text**. I can start telling her a story out loud and pick it up later by text.
+
+## What I’m working toward
+
+Imagine telling Hsin on Monday that you’re nervous about a talk on Friday. On Thursday, she offers to rehearse with you. When you get home on Friday, she asks how it went.
+
+I want Hsin to share the small moments between those conversations, too. Some days that might mean helping you finish a task. Other days it might mean sitting with you in silence.
 
 ## A fox in the palm of her hand
 
@@ -24,6 +30,6 @@ The children cheer. Her own lantern can wait.
 
 ---
 
-*Fan illustrations and original English adaptations inspired by Hsin’s in-game keepsake and character story. An independent project.*
+*An independent project inspired by [Hsin from Wuthering Waves](https://wutheringwaves.kurogames.com/en/main/news/detail/5497). These fan illustrations and original English adaptations draw on her in-game keepsake and character story.*
 
-[Back to the profile](https://github.com/Taxueovo)　·　[Email](mailto:shentongyuan02@gmail.com)
+[Back to the profile](https://github.com/Taxueovo)　/　[Email](mailto:shentongyuan02@gmail.com)
