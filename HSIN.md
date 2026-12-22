@@ -12,15 +12,15 @@ Hsin combines **keyword search** with **semantic search**. “Figure 4” matche
 
 ## Proactive check-ins
 
-Time alone can move Friday’s talk from **scheduled** to **elapsed**. Marking it **complete** requires evidence that I gave the talk.
+Hsin tracks **plans and outcomes** separately. “I’m presenting on Friday” tells her when the talk is due. She needs new evidence to know whether I gave it.
 
-Hsin can schedule a follow-up and decide later whether to interrupt. Quiet hours or a full-screen presentation can defer the check-in.
+Hsin decides whether to interrupt when a follow-up is due. Quiet hours or a full-screen presentation can delay it.
 
 ## Asynchronous tasks
 
 Changing a task’s goal creates a **new revision**. If I switch from “Summarize my slides” to “Challenge my conclusion,” a late summary cannot close the task. Completion requires evidence for the current goal.
 
-[Testing memory](notes/memory.md)　/　[When should an agent act?](notes/autonomy.md)
+[Memory tests](notes/memory.md)　/　[Agent autonomy](notes/autonomy.md)
 
 <img src=".github/assets/hsin/palm-fox.webp" width="49%" alt="Hsin holds a tiny round fox in her palm." /> <img src=".github/assets/hsin/lantern.webp" width="49%" alt="Hsin frees a paper lantern from the rocks while two children watch from the bank." />
 
