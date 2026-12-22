@@ -2,34 +2,28 @@
 
 # Hsin — A General-Purpose AI Companion
 
-I’m building Hsin as a desktop companion with **long-term memory across voice and text**. I can start telling her a story out loud and pick it up later by text.
+Hsin is a desktop companion with **long-term memory across voice and text**. She can work in the background while we talk.
 
-## What I’m working toward
+## Hybrid memory retrieval
 
-Imagine telling Hsin on Monday that you’re nervous about a talk on Friday. On Thursday, she offers to rehearse with you. When you get home on Friday, she asks how it went.
+Hsin combines **keyword search** with **semantic search**. “Figure 4” matches the exact phrase. “The chart we had to rescale” can find the same conversation by meaning.
 
-I want Hsin to share the small moments between those conversations, too. Some days that might mean helping you finish a task. Other days it might mean sitting with you in silence.
+**Access rules apply before ranking.** A group chat can retrieve only its own history, even when a private voice note is a closer match.
 
-## A fox in the palm of her hand
+## Proactive check-ins
 
-<img src=".github/assets/hsin/palm-fox.webp" width="100%" alt="Hsin holds up a tiny round fox she made by hand, with a sidelong smile." />
+Time alone can move Friday’s talk from **scheduled** to **elapsed**. Marking it **complete** requires evidence that I gave the talk.
 
-**Hsin**　“I had something quite majestic in mind.”<br>
-**You**　“It’s very round.”<br>
-**Hsin**　“Mm. Perhaps you could hold it for me while I think of a better word?”
+Hsin can schedule a follow-up and decide later whether to interrupt. Quiet hours or a full-screen presentation can defer the check-in.
 
-## One lantern among thousands
+## Asynchronous tasks
 
-<img src=".github/assets/hsin/lantern.webp" width="100%" alt="Hsin frees a paper lantern from the rocks while two children watch from the bank." />
+Changing a task’s goal creates a **new revision**. If I switch from “Summarize my slides” to “Challenge my conclusion,” a late summary cannot close the task. Completion requires evidence for the current goal.
 
-Her brush hovers over the blank paper. What does someone who receives a whole city’s wishes write on her own lantern?
+[Testing memory](notes/memory.md)　/　[When should an agent act?](notes/autonomy.md)
 
-A child calls out. One little light is caught between two stones. With a flick of her finger, Hsin sets it drifting again.
+<img src=".github/assets/hsin/palm-fox.webp" width="49%" alt="Hsin holds a tiny round fox in her palm." /> <img src=".github/assets/hsin/lantern.webp" width="49%" alt="Hsin frees a paper lantern from the rocks while two children watch from the bank." />
 
-The children cheer. Her own lantern can wait.
-
----
-
-*An independent project inspired by [Hsin from Wuthering Waves](https://wutheringwaves.kurogames.com/en/main/news/detail/5497). These fan illustrations and original English adaptations draw on her in-game keepsake and character story.*
+*An independent project with fan art inspired by [Hsin from Wuthering Waves](https://wutheringwaves.kurogames.com/en/main/news/detail/5497).*
 
 [Back to the profile](https://github.com/Taxueovo)　/　[Email](mailto:shentongyuan02@gmail.com)
