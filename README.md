@@ -20,6 +20,10 @@
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/row-hsin-light.svg" />
     <img src=".github/assets/row-hsin-dark.svg" width="100%" alt="Hsin — Private project overview. A desktop companion who remembers little things and picks up a conversation where you left off." />
   </picture></a><br />
+  <a href="https://github.com/Taxueovo/Taxueovo/blob/main/HSIN.md#a-fox-in-the-palm-of-her-hand"><img src=".github/assets/hsin/palm-fox.webp" alt="A fox in the palm of her hand — Hsin holds a little fox she made from a tuft of fur." width="48%" /></a>&ensp;<a href="https://github.com/Taxueovo/Taxueovo/blob/main/HSIN.md#one-lantern-among-thousands"><img src=".github/assets/hsin/lantern.webp" alt="One lantern among thousands — Hsin sets a stranded paper lantern drifting back into the light." width="48%" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Taxueovo/Shaft-Machining-Planner"><picture>
     <source media="(max-width: 900px)" srcset=".github/assets/row-shaft-v2-compact.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/row-shaft-v2-dark.svg" />

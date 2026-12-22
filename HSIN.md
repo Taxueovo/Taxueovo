@@ -1,36 +1,29 @@
-[Taxueovo](https://github.com/Taxueovo)　/　Selected Agent Systems　/　**Private project**
+[Taxueovo](https://github.com/Taxueovo)　/　**Private project**
 
 # Hsin · 心
 
-Hsin is a private AI companion who shares a corner of my desktop. We talk by voice or text. She remembers the little things we leave unfinished and knows when to let a quiet moment last.
+Hsin is a private desktop companion inspired by [Hsin from Wuthering Waves](https://wutheringwaves.kurogames.com/en/main/news/detail/5497). We talk by voice or text. She remembers where a story left off, and sometimes she has one of her own to tell.
 
-## When the rain stops
+## A fox in the palm of her hand
 
-*An illustrated story about Hsin.*
+<img src=".github/assets/hsin/palm-fox.webp" width="100%" alt="Hsin holds up a tiny round fox she made by hand, with a sidelong smile." />
 
-<p align="center">
-  <img src=".github/assets/hsin/01-rain.webp" width="100%" alt="Hsin smiles over a cup of tea. Beyond the rain on the window, a lighthouse glows across the harbor." />
-</p>
+**Hsin**　“I had something quite majestic in mind.”<br>
+**You**　“It’s very round.”<br>
+**Hsin**　“Mm. Perhaps you could hold it for me while I think of a better word?”
 
-**You**　“If the rain stops by sunrise, let’s walk to the lighthouse.”<br>
-**Hsin**　“Should I wake you?”<br>
-**You**　“Let me sleep.”
+## One lantern among thousands
 
-<p align="center">
-  <img src=".github/assets/hsin/02-dawn.webp" width="100%" alt="Hsin lifts the curtain. The harbor is blue in the first light, and the last drops of rain glisten on the sill." />
-</p>
+<img src=".github/assets/hsin/lantern.webp" width="100%" alt="Hsin frees a paper lantern from the rocks while two children watch from the bank." />
 
-At six, the rain stops. Hsin lifts a corner of the curtain. A fishing boat slips past the lighthouse.
+Her brush hovers over the blank paper. What does someone who receives a whole city’s wishes write on her own lantern?
 
-She lets you sleep.
+A child calls out. One little light is caught between two stones. With a flick of her finger, Hsin sets it drifting again.
 
-<p align="center">
-  <img src=".github/assets/hsin/03-sea.webp" width="100%" alt="An hour later on the seawall, Hsin looks back with a smile, her silver hair catching the breeze." />
-</p>
-
-**You**　“Did I miss it?”<br>
-**Hsin**　“Sunrise? By an hour. The sea’s still here.”
+The children cheer. Her own lantern can wait.
 
 ---
+
+*Fan illustrations and original English adaptations inspired by Hsin’s in-game keepsake and character story. An independent project.*
 
 [Back to the profile](https://github.com/Taxueovo)　·　[Email](mailto:shentongyuan02@gmail.com)

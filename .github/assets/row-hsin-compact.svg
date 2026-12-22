@@ -10,5 +10,4 @@
   <text x="4" y="66" class="body" font-size="17" font-weight="400">A desktop companion who remembers</text>
   <text x="4" y="89" class="body" font-size="17" font-weight="400">the little things between conversations.</text>
   <text x="4" y="119" class="soft" font-size="13.5" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">Conversation   /   Memory   /   Voice</text>
-  <line x1="4" x2="356" y1="141" y2="141" class="hair"/>
 </svg>

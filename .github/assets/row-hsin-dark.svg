@@ -9,5 +9,4 @@
   <text x="360" y="106" class="soft" font-size="15.5" font-weight="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">Conversation   /   Memory   /   Voice</text>
   <text x="1184" y="43" class="soft" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">OVERVIEW ↗</text>
   <text x="1184" y="72" class="red" font-size="15" font-weight="600" letter-spacing="1.4" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace">PRIVATE</text>
-  <line x1="16" x2="1184" y1="136" y2="136" class="hair"/>
 </svg>
